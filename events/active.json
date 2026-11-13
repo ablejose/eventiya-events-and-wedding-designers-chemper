@@ -1,0 +1,40 @@
+{
+  "slug": "eventiya-events-and-wedding-designers-chemper",
+  "name": "Eventiya Events And Wedding Designers",
+  "shortName": "Eventiya Events And Wedding Designers",
+  "descriptor": "Event Management",
+  "address": "Pulikurumba - Puranjan Rd, Chemperi, Keralam 670632",
+  "area": "Pulikurumba",
+  "city": "Chemperi",
+  "district": "Kannur",
+  "region": "Kerala",
+  "postalCode": "670632",
+  "geo": {
+    "lat": 12.107888800000001,
+    "lng": 75.55037209999999
+  },
+  "mapsLink": "https://maps.google.com/?cid=15260852315857112887",
+  "phone": "+91 70252 93445",
+  "whatsapp": "917025293445",
+  "instagram": "https://www.instagram.com/eventiya_events_chemperi",
+  "hours": "Open 9 am – 5 pm · closed Sun",
+  "opens": "09:00",
+  "closes": "17:00",
+  "rating": 5,
+  "reviewCount": 2,
+  "reviews": [
+    {
+      "name": "Deen Paul",
+      "rating": 5,
+      "quote": "Good work... Thanks eventiya events...."
+    }
+  ],
+  "gallery": [
+    "gallery/01.webp",
+    "gallery/02.webp",
+    "gallery/03.webp",
+    "gallery/04.webp",
+    "gallery/05.webp"
+  ],
+  "url": "https://eventiya-events-and-wedding-designe.vercel.app"
+}
