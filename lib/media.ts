@@ -1,8 +1,8 @@
-import { collage, create, hero, moment, styles } from "@/config/eventiya";
+import { collage, create, hero, moment, styles } from "@/config/page";
 import { LIMITS } from "@/lib/admin/limits";
 
 /**
- * The site's editable media. Defaults come from config/eventiya.ts (files under
+ * The site's editable media. Defaults come from config/page.ts (files under
  * public/events/...); the admin panel saves overrides to Vercel Blob as
  * site/media.json. Paths are either relative ("gallery/01.webp", resolved by
  * asset()) or absolute Blob URLs for uploaded files.

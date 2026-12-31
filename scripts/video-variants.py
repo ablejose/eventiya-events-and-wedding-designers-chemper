@@ -17,7 +17,7 @@ import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBLIC = os.path.join(ROOT, "public")
-VIDEO = os.path.join(PUBLIC, "events", "eventiya-events-and-wedding-designers-chemper", "video")
+VIDEO = os.path.join(PUBLIC, "events", "wink-events-and-catering-pathanapuram", "video")
 
 # 24 fps is plenty for a muted background loop and saves ~15% over 30.
 # Settings chosen by SSIM against the H.264 originals (~0.97, no visible loss on a phone).

@@ -40,6 +40,21 @@ body {
   }
 }
 
+/* A hero picture without a clip still breathes: transform only, so it costs no layout or paint. */
+@media (prefers-reduced-motion: no-preference) {
+  .slow-zoom {
+    animation: slow-zoom 18s ease-out both;
+  }
+}
+@keyframes slow-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
 /* Reveal-on-scroll: CSS does the motion, components/Reveal.tsx only adds .is-in. */
 .reveal {
   opacity: 0;

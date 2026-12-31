@@ -2,26 +2,26 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "eventiya-dev",
+      "name": "wink-dev",
       "runtimeExecutable": "npx",
       "runtimeArgs": [
         "next",
         "dev",
         "-p",
-        "3017"
+        "3027"
       ],
-      "port": 3017
+      "port": 3027
     },
     {
-      "name": "eventiya-prod",
+      "name": "wink-prod",
       "runtimeExecutable": "C:/nvm4w/nodejs/node.exe",
       "runtimeArgs": [
         "node_modules/next/dist/bin/next",
         "start",
         "-p",
-        "3019"
+        "3029"
       ],
-      "port": 3019
+      "port": 3029
     }
   ]
 }

@@ -11,11 +11,12 @@ An AVIF is only kept (and listed) when it is actually smaller than the WebP.
 import json
 import os
 import sys
+from concurrent.futures import ProcessPoolExecutor
 
 from PIL import Image
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SLUG = "eventiya-events-and-wedding-designers-chemper"
+SLUG = "wink-events-and-catering-pathanapuram"
 PUBLIC = os.path.join(ROOT, "public")
 BASE = os.path.join(PUBLIC, "events", SLUG)
 
@@ -46,35 +47,41 @@ def save_pair(img, stem, width, out):
     return True
 
 
+def make(job):
+    """All sizes and formats of one image -> (url, manifest entry, byte counts)."""
+    src, widths = job
+    stem, stats = os.path.splitext(src)[0], {"bytes_webp": 0, "bytes_avif": 0}
+    with Image.open(src) as im:
+        im.load()
+        w0, h0 = im.size
+        avif = save_pair(im, stem, None, stats)
+        ws = [w for w in widths if w < w0]
+        for w in ws:
+            avif = save_pair(im.resize((w, round(h0 * w / w0)), Image.LANCZOS), stem, w, stats) and avif
+    url = "/" + os.path.relpath(src, PUBLIC).replace(os.sep, "/")
+    return url, {"w": sorted(ws) + [w0], "avif": avif}, stats
+
+
 def main():
-    manifest = {}
-    stats = {"bytes_webp": 0, "bytes_avif": 0}
+    jobs = []
     for folder, widths in PLAN:
         d = os.path.join(BASE, folder)
         for name in sorted(os.listdir(d)):
-            # originals only: skip our own variants (name-360.webp) and non-webp files
+            # skip our own variants (name-360.webp) and non-webp files
             base, ext = os.path.splitext(name)
             # (a bare number like "01" is an original; "01-560" is a variant)
             if ext != ".webp" or ("-" in base and base.rsplit("-", 1)[-1].isdigit()):
                 continue
             if folder == "video" and "poster" not in base:
                 continue
-            src = os.path.join(d, name)
-            stem = os.path.join(d, base)
-            with Image.open(src) as im:
-                im.load()
-                w0, h0 = im.size
-                avif = save_pair(im, stem, None, stats)
-                ws = []
-                for w in widths:
-                    if w >= w0:
-                        continue
-                    small = im.resize((w, round(h0 * w / w0)), Image.LANCZOS)
-                    a = save_pair(small, stem, w, stats)
-                    avif = avif and a
-                    ws.append(w)
-            url = "/" + os.path.relpath(src, PUBLIC).replace(os.sep, "/")
-            manifest[url] = {"w": sorted(ws) + [w0], "avif": avif}
+            jobs.append((os.path.join(d, name), widths))
+    manifest, stats = {}, {"bytes_webp": 0, "bytes_avif": 0}
+    # A few images at a time; half the cores, so the computer stays usable.
+    with ProcessPoolExecutor(max_workers=max(1, (os.cpu_count() or 2) // 2)) as pool:
+        for url, entry, st in pool.map(make, jobs):
+            manifest[url] = entry
+            for k in stats:
+                stats[k] += st[k]
 
     out = os.path.join(ROOT, "lib", "image-variants.json")
     with open(out, "w", encoding="utf-8") as f:

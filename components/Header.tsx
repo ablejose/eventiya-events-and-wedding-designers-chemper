@@ -69,9 +69,7 @@ export default function Header() {
         "fixed inset-x-0 top-0 z-50 transition-all duration-500",
         solid
           ? "border-b border-sand/70 bg-[rgba(255,255,255,0.97)] md:bg-[rgba(255,255,255,0.88)] md:backdrop-blur-[16px]"
-          : logoWide
-            ? "border-b border-transparent bg-gradient-to-b from-black/55 via-black/20 to-transparent"
-            : "border-b border-espresso/30 bg-[rgba(36,28,21,0.97)] md:bg-[rgba(36,28,21,0.92)] md:backdrop-blur-[10px]"
+          : "border-b border-transparent bg-gradient-to-b from-black/60 via-black/25 to-transparent"
       )}
     >
       <div className={cn("mx-auto flex max-w-shell items-center justify-between px-5 md:px-8", logoWide ? "py-2.5" : "py-4")}>

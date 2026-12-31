@@ -1,5 +1,5 @@
 {
- "/events/eventiya-events-and-wedding-designers-chemper/create/cultural.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/buffet.webp": {
   "avif": true,
   "w": [
    320,
@@ -7,7 +7,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/dining.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/draping.webp": {
   "avif": true,
   "w": [
    320,
@@ -15,7 +15,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/draping.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/entrance.webp": {
   "avif": true,
   "w": [
    320,
@@ -23,7 +23,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/entrance.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/lighting.webp": {
   "avif": true,
   "w": [
    320,
@@ -31,7 +31,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/haldi.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/live.webp": {
   "avif": true,
   "w": [
    320,
@@ -39,7 +39,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/lighting.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/sadya.webp": {
   "avif": true,
   "w": [
    320,
@@ -47,7 +47,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/mandap.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/stage.webp": {
   "avif": true,
   "w": [
    320,
@@ -55,7 +55,7 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/create/stage.webp": {
+ "/events/wink-events-and-catering-pathanapuram/create/tables.webp": {
   "avif": true,
   "w": [
    320,
@@ -63,96 +63,73 @@
    640
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/01.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/01.webp": {
   "avif": true,
   "w": [
    1000,
-   1400
+   1200
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/02.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/02.webp": {
   "avif": true,
   "w": [
-   775
+   736
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/03.webp": {
-  "avif": true,
-  "w": [
-   1000,
-   1254
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/04.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/03.webp": {
   "avif": true,
   "w": [
    1000,
-   1033
+   1200
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/05.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/04.webp": {
   "avif": true,
   "w": [
    1000,
-   1400
+   1200
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/06.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/05.webp": {
   "avif": true,
   "w": [
    1000,
-   1080
+   1200
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/07.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/06.webp": {
+  "avif": true,
+  "w": [
+   736
+  ]
+ },
+ "/events/wink-events-and-catering-pathanapuram/gallery/07.webp": {
   "avif": true,
   "w": [
    1000,
-   1050
+   1376
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/08.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/08.webp": {
+  "avif": true,
+  "w": [
+   351
+  ]
+ },
+ "/events/wink-events-and-catering-pathanapuram/gallery/09.webp": {
   "avif": true,
   "w": [
    1000,
-   1050
+   1200
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/09.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/10.webp": {
   "avif": true,
   "w": [
-   1000,
-   1400
+   720
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/10.webp": {
-  "avif": true,
-  "w": [
-   1000,
-   1056
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/11.webp": {
-  "avif": true,
-  "w": [
-   1000,
-   1280
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/12.webp": {
-  "avif": true,
-  "w": [
-   796
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/13.webp": {
-  "avif": true,
-  "w": [
-   1000,
-   1050
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/01.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/01.webp": {
   "avif": true,
   "w": [
    380,
@@ -160,14 +137,15 @@
    760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/02.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/02.webp": {
   "avif": true,
   "w": [
    380,
-   421
+   560,
+   736
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/03.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/03.webp": {
   "avif": true,
   "w": [
    380,
@@ -175,15 +153,7 @@
    760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/04.webp": {
-  "avif": true,
-  "w": [
-   380,
-   560,
-   622
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/05.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/04.webp": {
   "avif": true,
   "w": [
    380,
@@ -191,7 +161,7 @@
    760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/06.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/05.webp": {
   "avif": true,
   "w": [
    380,
@@ -199,23 +169,15 @@
    760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/07.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/06.webp": {
   "avif": true,
   "w": [
    380,
    560,
-   570
+   736
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/08.webp": {
-  "avif": true,
-  "w": [
-   380,
-   560,
-   570
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/09.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/07.webp": {
   "avif": true,
   "w": [
    380,
@@ -223,15 +185,13 @@
    760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/10.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/08.webp": {
   "avif": true,
   "w": [
-   380,
-   560,
-   573
+   351
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/11.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/09.webp": {
   "avif": true,
   "w": [
    380,
@@ -239,22 +199,15 @@
    760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/12.webp": {
-  "avif": true,
-  "w": [
-   380,
-   432
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/gallery/thumb/13.webp": {
+ "/events/wink-events-and-catering-pathanapuram/gallery/thumb/10.webp": {
   "avif": true,
   "w": [
    380,
    560,
-   570
+   720
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/styles/christian.webp": {
+ "/events/wink-events-and-catering-pathanapuram/styles/evening.webp": {
   "avif": true,
   "w": [
    360,
@@ -262,7 +215,7 @@
    720
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/styles/haldi.webp": {
+ "/events/wink-events-and-catering-pathanapuram/styles/feast.webp": {
   "avif": true,
   "w": [
    360,
@@ -270,7 +223,7 @@
    720
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/styles/reception.webp": {
+ "/events/wink-events-and-catering-pathanapuram/styles/reception.webp": {
   "avif": true,
   "w": [
    360,
@@ -278,7 +231,7 @@
    720
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/styles/traditional.webp": {
+ "/events/wink-events-and-catering-pathanapuram/styles/traditional.webp": {
   "avif": true,
   "w": [
    360,
@@ -286,38 +239,38 @@
    720
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/video/hero-poster-m.webp": {
-  "avif": true,
-  "w": [
-   480,
-   540
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/video/hero-poster.webp": {
+ "/events/wink-events-and-catering-pathanapuram/video/hero-poster-m.webp": {
   "avif": true,
   "w": [
    480,
    720,
-   960,
-   1280
+   760
   ]
  },
- "/events/eventiya-events-and-wedding-designers-chemper/video/moment-poster-m.webp": {
-  "avif": true,
-  "w": [
-   480,
-   720,
-   864
-  ]
- },
- "/events/eventiya-events-and-wedding-designers-chemper/video/moment-poster.webp": {
+ "/events/wink-events-and-catering-pathanapuram/video/hero-poster.webp": {
   "avif": true,
   "w": [
    480,
    720,
    960,
    1280,
-   1920
+   1600
+  ]
+ },
+ "/events/wink-events-and-catering-pathanapuram/video/moment-poster-m.webp": {
+  "avif": true,
+  "w": [
+   480,
+   716
+  ]
+ },
+ "/events/wink-events-and-catering-pathanapuram/video/moment-poster.webp": {
+  "avif": true,
+  "w": [
+   480,
+   720,
+   960,
+   1200
   ]
  }
 }

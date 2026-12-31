@@ -1,6 +1,6 @@
 import { site } from "@/config/site";
 import { seo } from "@/config/seo";
-import { faq, offerings } from "@/config/eventiya";
+import { faq, offerings } from "@/config/page";
 import { menu } from "@/config/menu";
 
 /**

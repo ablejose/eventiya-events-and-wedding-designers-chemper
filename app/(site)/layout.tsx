@@ -7,7 +7,7 @@ import Warmup from "@/components/Warmup";
 // Runs before first paint: the intro plays once per tab session, not on every page view.
 // The timer is a safety net: if CSS animations are paused (some battery savers, background
 // tabs) the intro is still removed after 2.6s instead of covering the page.
-const INTRO_ONCE = `(function(){var d=document.documentElement;try{var s=sessionStorage;if(s.getItem("ev-intro"))d.classList.add("no-intro");else s.setItem("ev-intro","1")}catch(e){}setTimeout(function(){d.classList.add("no-intro")},2600)})()`;
+const INTRO_ONCE = `(function(){var d=document.documentElement;try{var s=sessionStorage;if(s.getItem("wink-intro"))d.classList.add("no-intro");else s.setItem("wink-intro","1")}catch(e){}setTimeout(function(){d.classList.add("no-intro")},2600)})()`;
 
 /** The public site's chrome. A route group, so the URL is still "/". */
 export default function SiteLayout({ children }: { children: React.ReactNode }) {

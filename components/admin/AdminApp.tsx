@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useEffect, useMemo, useState } from "react";
-import { create as createCopy, styles as stylesCopy } from "@/config/eventiya";
+import { create as createCopy, styles as stylesCopy } from "@/config/page";
 import { IMAGE_SPECS, LIMITS, mb } from "@/lib/admin/limits";
 import { checkVideo, posterFrom, processImage, setUploadRoot, uploadBlob } from "@/lib/admin/media-tools";
 import { asset } from "@/lib/copy";
@@ -50,9 +50,9 @@ function useNow(active: boolean) {
 
 const btn =
   "inline-flex items-center justify-center gap-1.5 rounded-full px-4 py-2 font-sans text-sm font-medium transition disabled:cursor-not-allowed disabled:opacity-40";
-const primary = `${btn} bg-[#540019] text-white hover:bg-[#6d0a28]`;
-const ghost = `${btn} border border-[#540019]/25 text-[#540019] hover:bg-[#540019]/5`;
-const small = "rounded-full px-2.5 py-1 text-xs font-medium text-[#540019] hover:bg-[#540019]/10 disabled:opacity-30";
+const primary = `${btn} bg-[#0f3b2e] text-white hover:bg-[#17523f]`;
+const ghost = `${btn} border border-[#0f3b2e]/25 text-[#0f3b2e] hover:bg-[#0f3b2e]/5`;
+const small = "rounded-full px-2.5 py-1 text-xs font-medium text-[#0f3b2e] hover:bg-[#0f3b2e]/10 disabled:opacity-30";
 
 function Pick({
   accept,
@@ -109,10 +109,10 @@ export default function AdminApp() {
 function Shell({ children, bar }: { children: React.ReactNode; bar?: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-[#fbf7f8] font-sans text-ink">
-      <header className="z-20 bg-[#540019] text-white shadow md:sticky md:top-0">
+      <header className="z-20 bg-[#0f3b2e] text-white shadow md:sticky md:top-0">
         <div className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-3 px-4 py-3">
           <div>
-            <p className="font-display text-xl leading-none">Eventiya</p>
+            <p className="font-display text-xl leading-none">Wink Events</p>
             <p className="mt-0.5 text-[0.7rem] uppercase tracking-[0.18em] text-white/70">Site photos &amp; videos</p>
           </div>
           {bar}
@@ -145,8 +145,8 @@ function Login({ onIn }: { onIn: () => void }) {
 
   return (
     <Shell>
-      <form onSubmit={submit} className="mx-auto mt-10 max-w-sm rounded-3xl bg-white p-8 text-center shadow-[0_24px_60px_-30px_rgba(84,0,25,0.45)]">
-        <h1 className="font-display text-3xl text-[#540019]">Admin sign in</h1>
+      <form onSubmit={submit} className="mx-auto mt-10 max-w-sm rounded-3xl bg-white p-8 text-center shadow-[0_24px_60px_-30px_rgb(var(--espresso-rgb)/0.45)]">
+        <h1 className="font-display text-3xl text-[#0f3b2e]">Admin sign in</h1>
         <p className="mt-2 text-sm text-ink/60">Enter the passcode to edit the website&apos;s photos and videos.</p>
         <input
           autoFocus
@@ -158,7 +158,7 @@ function Login({ onIn }: { onIn: () => void }) {
           value={code}
           onChange={(e) => setCode(e.target.value.replace(/\D/g, ""))}
           aria-label="Passcode"
-          className="mt-6 w-full rounded-2xl border border-ink/15 px-4 py-3 text-center text-2xl tracking-[0.5em] outline-none focus:border-[#540019]"
+          className="mt-6 w-full rounded-2xl border border-ink/15 px-4 py-3 text-center text-2xl tracking-[0.5em] outline-none focus:border-[#0f3b2e]"
         />
         {msg && (locked || !msg.until) && (
           <p role="alert" className="mt-3 text-sm text-red-700">
@@ -330,7 +330,7 @@ function Editor({ onOut }: { onOut: () => void }) {
     <div className="flex flex-wrap items-center gap-2">
       <a href="/" target="_blank" rel="noreferrer" className={`${btn} border border-white/30 text-white hover:bg-white/10`}>View site</a>
       <button onClick={() => setPassOpen(true)} className={`${btn} border border-white/30 text-white hover:bg-white/10`}>Change passcode</button>
-      <button onClick={logout} className={`${btn} bg-white text-[#540019] hover:bg-white/90`}>Sign out</button>
+      <button onClick={logout} className={`${btn} bg-white text-[#0f3b2e] hover:bg-white/90`}>Sign out</button>
     </div>
   );
 
@@ -425,7 +425,7 @@ function Editor({ onOut }: { onOut: () => void }) {
           </div>
         }
       >
-        {status["collage-add"] && <p className="mb-3 text-sm text-[#540019]">{status["collage-add"]}</p>}
+        {status["collage-add"] && <p className="mb-3 text-sm text-[#0f3b2e]">{status["collage-add"]}</p>}
         <ul className="grid gap-3 sm:grid-cols-2">
           {draft.collage.map((c, i) => (
             <li key={`${c.src}-${i}`} className="flex gap-3 rounded-2xl border border-ink/10 bg-white p-2.5">
@@ -471,11 +471,11 @@ function Editor({ onOut }: { onOut: () => void }) {
                   value={c.alt}
                   maxLength={LIMITS.alt.max}
                   onChange={(e) => setItem(i, { alt: e.target.value })}
-                  placeholder="Describe the photo, e.g. Floral wedding stage, Chemperi"
+                  placeholder="Describe the photo, e.g. Floral wedding stage, Pathanapuram"
                   className="mt-1.5 w-full rounded-lg border border-ink/15 px-2 py-1 text-xs"
                   aria-label={`Description of photo ${i + 1}`}
                 />
-                {status[`collage-${i}`] && <p className="mt-1 text-xs text-[#540019]">{status[`collage-${i}`]}</p>}
+                {status[`collage-${i}`] && <p className="mt-1 text-xs text-[#0f3b2e]">{status[`collage-${i}`]}</p>}
               </div>
             </li>
           ))}
@@ -524,10 +524,10 @@ function Editor({ onOut }: { onOut: () => void }) {
 
 function Section({ title, note, action, children }: { title: string; note?: string; action?: React.ReactNode; children: React.ReactNode }) {
   return (
-    <section className="mb-6 rounded-3xl bg-white p-5 shadow-[0_18px_40px_-30px_rgba(84,0,25,0.5)] md:p-6">
+    <section className="mb-6 rounded-3xl bg-white p-5 shadow-[0_18px_40px_-30px_rgb(var(--espresso-rgb)/0.5)] md:p-6">
       <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
         <div className="max-w-xl">
-          <h2 className="font-display text-2xl text-[#540019]">{title}</h2>
+          <h2 className="font-display text-2xl text-[#0f3b2e]">{title}</h2>
           {note && <p className="mt-1 text-xs leading-relaxed text-ink/55">{note}</p>}
         </div>
         {action}
@@ -637,7 +637,7 @@ function PasscodeDialog({ onClose, onDone }: { onClose: () => void; onDone: () =
         maxLength={max}
         value={value}
         onChange={(e) => set(e.target.value.replace(/\D/g, ""))}
-        className="mt-1 w-full rounded-xl border border-ink/15 px-3 py-2 text-lg tracking-[0.3em] outline-none focus:border-[#540019]"
+        className="mt-1 w-full rounded-xl border border-ink/15 px-3 py-2 text-lg tracking-[0.3em] outline-none focus:border-[#0f3b2e]"
       />
     </label>
   );
@@ -645,7 +645,7 @@ function PasscodeDialog({ onClose, onDone }: { onClose: () => void; onDone: () =
   return (
     <div role="dialog" aria-modal className="fixed inset-0 z-40 grid place-items-center bg-black/50 p-4" onClick={onClose}>
       <form onClick={(e) => e.stopPropagation()} onSubmit={submit} className="w-full max-w-sm rounded-3xl bg-white p-6">
-        <h2 className="font-display text-2xl text-[#540019]">Change passcode</h2>
+        <h2 className="font-display text-2xl text-[#0f3b2e]">Change passcode</h2>
         <p className="mt-1 text-xs text-ink/55">{min}–{max} digits. Longer is safer. Other signed-in devices will be signed out.</p>
         {field("Current passcode", current, setCurrent, "current-password")}
         {field("New passcode", next, setNext, "new-password")}

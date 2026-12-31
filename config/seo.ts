@@ -5,7 +5,7 @@ import { t } from "@/lib/copy";
 import { brandAssets, heroSlides, site } from "@/config/site";
 import { menu } from "@/config/menu";
 import { reviews } from "@/config/reviews";
-import { faq, offerings } from "@/config/eventiya";
+import { faq, offerings } from "@/config/page";
 
 const s = templateCopy.seo;
 
@@ -98,7 +98,7 @@ const business = {
       }))
     : undefined,
   knowsAbout: offerings.map((o) => o.name),
-  // What they really offer (config/eventiya.ts), each served across the same towns.
+  // What they really offer (config/page.ts), each served across the same towns.
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Event management, wedding décor & catering",

@@ -66,7 +66,7 @@ export async function validateForSave(raw: unknown, current: MediaState): Promis
 
   const state = mergeMedia(r);
   // Empty descriptions still help nobody: fill a sensible, local one.
-  state.collage = state.collage.map((c) => ({ ...c, alt: c.alt.trim() || "Wedding and event décor by Eventiya, Chemperi, Kannur" }));
+  state.collage = state.collage.map((c) => ({ ...c, alt: c.alt.trim() || "Wedding and event décor and catering, Pathanapuram, Kollam" }));
 
   const known = new Set(mediaUrls(current));
   const videoUrls = new Set([state.hero.src, state.moment.src, state.hero.small?.src, state.moment.small?.src].filter(Boolean) as string[]);

@@ -1,109 +1,259 @@
 {
-  "slug": "eventiya-events-and-wedding-designers-chemper",
-  "name": "Eventiya Events And Wedding Designers",
-  "shortName": "Eventiya",
-  "descriptor": "Events & Wedding Designers",
-  "variant": "events",
-  "headline": "We create, you celebrate.",
-  "tagline": "We create… you celebrate. Weddings and events styled end to end in Chemperi, Kannur.",
-  "address": "Pulikurumba - Puranjan Rd, Chemperi, Keralam 670632",
-  "street": "Pulikurumba - Puranjan Rd",
-  "area": "Pulikurumba",
-  "city": "Chemperi",
-  "district": "Kannur",
+  "slug": "wink-events-and-catering-pathanapuram",
+  "name": "Wink Events and Catering",
+  "shortName": "Wink",
+  "descriptor": "Catering & Events",
+  "variant": "catering",
+  "headline": "Every feast, a celebration.",
+  "tagline": "Wedding catering and events in Pathanapuram, cooked and styled with care.",
+  "address": "Chirayil Puthen Veedu, Maloor College PO, Chelikkuzhy, Pathanapuram, Kerala 691556",
+  "street": "Chirayil Puthen Veedu, Maloor College PO, Chelikkuzhy",
+  "area": "Chelikkuzhy",
+  "city": "Pathanapuram",
+  "district": "Kollam",
   "region": "Kerala",
-  "postalCode": "670632",
+  "postalCode": "691556",
   "geo": {
-    "lat": 12.107888800000001,
-    "lng": 75.55037209999999
+    "lat": 9.100443799999999,
+    "lng": 76.8037811
   },
-  "mapsLink": "https://maps.google.com/?cid=15260852315857112887",
+  "mapsLink": "https://maps.google.com/?cid=2170688844638977162",
   "serviceAreas": [
-    "Chemperi",
-    "Sreekandapuram",
-    "Payyavoor",
-    "Alakode",
-    "Naduvil",
-    "Thaliparamba",
-    "Iritty",
-    "Irikkur",
-    "Mayyil",
-    "Kannur"
+    "Pathanapuram",
+    "Punalur",
+    "Kottarakkara",
+    "Anchal",
+    "Adoor",
+    "Konni",
+    "Pathanamthitta",
+    "Kollam"
   ],
-  "phone": "+91 70252 93445",
-  "whatsapp": "917025293445",
-  "instagram": "https://www.instagram.com/eventiya_events_chemperi",
-  "hours": "Open 9 am – 5 pm · closed Sun",
-  "opens": "09:00",
-  "closes": "17:00",
-  "rating": 5,
-  "reviewCount": 2,
+  "phone": "+91 75919 05349",
+  "whatsapp": "917591905349",
+  "rating": 4.9,
+  "reviewCount": 34,
   "reviews": [
     {
-      "name": "Deen Paul",
+      "name": "Sreekala Kala",
       "rating": 5,
-      "quote": "Good work... Thanks eventiya events...."
+      "quote": "Food is nice 👍🏻 Caterings good Prices are low theres nothing u could ask more Really prefer"
     },
     {
-      "name": "Joseph Mathew",
-      "rating": 5
+      "name": "Lejitha Lekshmanan",
+      "rating": 5,
+      "quote": "Food is art and food is love and we should show love and appreciation for whose who cook it by eating it with relish _like winks event"
+    },
+    {
+      "name": "RAHUL NADH R",
+      "rating": 5,
+      "quote": "Well coordination and quality Tnks for making my precious moments superb Tnku wink events"
+    },
+    {
+      "name": "Salu Salu",
+      "rating": 5,
+      "quote": "Their interaction with the customers was so good and the services are satisfying🙌"
+    },
+    {
+      "name": "Neeraj Neeraj",
+      "rating": 5,
+      "quote": "My family is satisfied and happy with wink events and team Tankuuuu wink events ❤️"
     }
   ],
   "gallery": [
     {
       "src": "gallery/01.webp",
-      "alt": "Illuminated wedding entrance arch with a glowing floral tunnel at Chemperi Meadows"
+      "alt": "Floral wedding entrance with gold drapes, lamps and a petal path at dusk"
     },
     {
       "src": "gallery/02.webp",
-      "alt": "Banquet hall draped in gold with crystal chandeliers and a floral aisle, decorated by Eventiya"
+      "alt": "Reception hall draped in red fabric with crystal chandeliers over a white stage"
     },
     {
       "src": "gallery/03.webp",
-      "alt": "Evening wedding dining lawn with red rose centrepieces under string lights"
+      "alt": "Bride in a red veil under strings of fairy lights"
     },
     {
       "src": "gallery/04.webp",
-      "alt": "White wedding stage decoration with cascading florals and fairy lights by Eventiya, Chemperi"
+      "alt": "Kerala sadya on banana leaves along a long dining table"
     },
     {
       "src": "gallery/05.webp",
-      "alt": "White arched wedding entrance with chandeliers, florals and a welcome board"
+      "alt": "Banquet tables with white linen, gold sashes and rose centrepieces"
     },
     {
       "src": "gallery/06.webp",
-      "alt": "Courtyard canopy of fairy lights over yellow and purple drapes for an evening event"
+      "alt": "Night buffet line on a lawn lit with fairy lights"
     },
     {
       "src": "gallery/07.webp",
-      "alt": "Kathakali artist and Mohiniyattam dancers with the bride and groom at a Kerala wedding"
+      "alt": "Wedding mandap on a stage with marigold garlands and flower pillars"
     },
     {
       "src": "gallery/08.webp",
-      "alt": "Couple on a blue-lit wedding reception stage with a white sofa and florals"
+      "alt": "Row of serving dishes filled with curries and rice"
     },
     {
       "src": "gallery/09.webp",
-      "alt": "Night welcome lawn with lit WELCOME blocks and an arch of string lights"
+      "alt": "Indian wedding buffet with curries, breads and flowers"
     },
     {
       "src": "gallery/10.webp",
-      "alt": "Haldi decoration with marigold strings, umbrellas and brass urulis by Eventiya, Kannur"
-    },
-    {
-      "src": "gallery/11.webp",
-      "alt": "Carved wooden Ganesha wedding mandap with brass lamps and fern planters"
-    },
-    {
-      "src": "gallery/12.webp",
-      "alt": "Bride walking through a canopy of pink flowers with her family"
-    },
-    {
-      "src": "gallery/13.webp",
-      "alt": "Gold wedding welcome frame with the couple's portrait, brass lamps and florals"
+      "alt": "Outdoor reception with lantern lights, red carpet and dressed tables"
     }
   ],
-  "url": "https://eventiyaevents.in",
+  "url": "https://winkevents.vercel.app",
+  "menuPresets": [
+    {
+      "title": "Traditional Sadya",
+      "note": "Banana-leaf feast",
+      "items": [
+        "sadya-salt",
+        "sadya-ghee",
+        "sadya-varutha-upperi",
+        "sadya-sharkkara-upperi",
+        "sadya-naranga-achar",
+        "sadya-manga-achar",
+        "sadya-inchi-curry",
+        "sadya-aviyal",
+        "sadya-beans-poriyal",
+        "sadya-kichadi",
+        "sadya-pavakka-kichadi",
+        "sadya-beetroot-pachadi",
+        "sadya-pineapple-pachadi",
+        "sadya-koottu-curry",
+        "sadya-olan",
+        "sadya-kalan",
+        "sadya-mezhukkupuratti",
+        "sadya-madhura-curry",
+        "sadya-theeyal",
+        "sadya-thenga-chammandhi",
+        "sadya-erisseri",
+        "sadya-pulisseri",
+        "sadya-matta-choru",
+        "sadya-ponni-rice",
+        "sadya-parippu",
+        "sadya-sambar",
+        "sadya-rasam",
+        "sadya-moru-kachiyath",
+        "sadya-moru",
+        "sadya-ada-payasam",
+        "sadya-paal-payasam",
+        "sadya-semiya-payasam",
+        "sadya-cherupayar-payasam",
+        "sadya-kadala-payasam",
+        "sadya-pineapple-payasam",
+        "sadya-boli",
+        "sadya-pazham",
+        "sadya-pappadam"
+      ]
+    },
+    {
+      "title": "Biriyani Feast",
+      "note": "Biriyani, fry & sides",
+      "items": [
+        "welcome-lime-juice",
+        "biriyani-chicken-biriyani",
+        "chicken-chicken-65",
+        "beef-beef-fry",
+        "fish-fish-fry",
+        "salads-onion-tomato-curd-salad",
+        "salads-challas",
+        "pickles-mango-pickle",
+        "pickles-dates-pickle",
+        "desserts-fruit-salad",
+        "desserts-cassatta",
+        "desserts-cup-ice-cream",
+        "tea-ginger-tea"
+      ]
+    },
+    {
+      "title": "Grand Dinner",
+      "note": "Appam, roasts & desserts",
+      "items": [
+        "welcome-watermelon-juice",
+        "starters-chicken-cutlet",
+        "breads-palappam",
+        "breads-idiyappam",
+        "breads-ney-pathal",
+        "mutton-mutton-stew",
+        "duck-duck-roast",
+        "fish-fish-molee",
+        "rice-ghee-rice",
+        "chicken-chicken-roast",
+        "beef-beef-mappas",
+        "pork-pork-fry",
+        "salads-green-salad",
+        "pickles-mango-pickle",
+        "desserts-elaneer-pudding",
+        "desserts-gulab-jamun-with-ice-cream",
+        "tea-tulsi-tea"
+      ]
+    }
+  ],
+  "theme": {
+    "primary": "#D2A54E",
+    "accent": "#8F6A1F",
+    "dark": "#0F3B2E"
+  },
+  "media": {
+    "heroSlides": [
+      {
+        "src": "video/hero-poster.webp",
+        "alt": "Wedding entrance with gold drapes, flowers and fairy lights"
+      }
+    ],
+    "about": [
+      {
+        "src": "styles/feast.webp",
+        "alt": "Kerala sadya on a banana leaf"
+      }
+    ],
+    "ogImage": "og-image.jpg",
+    "brandDir": "brand"
+  },
+  "seo": {
+    "title": "Catering & Event Management in Pathanapuram, Kollam | Wink",
+    "description": "Wink Events and Catering, Pathanapuram: wedding catering, Kerala sadya, biriyani & buffets, plus event management and décor across Kollam. WhatsApp us.",
+    "ogDescription": "Wink Events and Catering, Pathanapuram: wedding catering, Kerala sadya, biriyani & buffets, plus event management and décor across Kollam. WhatsApp us.",
+    "keywords": [
+      "catering Pathanapuram",
+      "catering services Pathanapuram",
+      "best catering Pathanapuram",
+      "wedding catering Pathanapuram",
+      "Kerala sadya catering Pathanapuram",
+      "biriyani catering Pathanapuram",
+      "event management Pathanapuram",
+      "best event management Pathanapuram",
+      "event planners Pathanapuram",
+      "wedding planners Pathanapuram",
+      "stage decoration Pathanapuram",
+      "wedding decoration Pathanapuram",
+      "catering Kollam",
+      "catering services Kollam",
+      "best catering Kollam",
+      "wedding catering Kollam",
+      "Kerala sadya catering Kollam",
+      "biriyani catering Kollam",
+      "event management Kollam",
+      "best event management Kollam",
+      "event planners Kollam",
+      "wedding planners Kollam",
+      "stage decoration Kollam",
+      "wedding decoration Kollam",
+      "catering Punalur",
+      "catering Kottarakkara",
+      "catering Anchal",
+      "catering Adoor",
+      "catering Konni",
+      "catering Pathanamthitta",
+      "event management Punalur",
+      "event management Kottarakkara",
+      "event management Anchal",
+      "event management Adoor",
+      "event management Konni",
+      "event management Pathanamthitta"
+    ]
+  },
   "menu": [
     {
       "id": "welcome",
@@ -1443,153 +1593,5 @@
         }
       ]
     }
-  ],
-  "menuPresets": [
-    {
-      "title": "Traditional Sadya",
-      "note": "Banana-leaf feast",
-      "items": [
-        "sadya-salt",
-        "sadya-ghee",
-        "sadya-varutha-upperi",
-        "sadya-sharkkara-upperi",
-        "sadya-naranga-achar",
-        "sadya-manga-achar",
-        "sadya-inchi-curry",
-        "sadya-aviyal",
-        "sadya-beans-poriyal",
-        "sadya-kichadi",
-        "sadya-pavakka-kichadi",
-        "sadya-beetroot-pachadi",
-        "sadya-pineapple-pachadi",
-        "sadya-koottu-curry",
-        "sadya-olan",
-        "sadya-kalan",
-        "sadya-mezhukkupuratti",
-        "sadya-madhura-curry",
-        "sadya-theeyal",
-        "sadya-thenga-chammandhi",
-        "sadya-erisseri",
-        "sadya-pulisseri",
-        "sadya-matta-choru",
-        "sadya-ponni-rice",
-        "sadya-parippu",
-        "sadya-sambar",
-        "sadya-rasam",
-        "sadya-moru-kachiyath",
-        "sadya-moru",
-        "sadya-ada-payasam",
-        "sadya-paal-payasam",
-        "sadya-semiya-payasam",
-        "sadya-cherupayar-payasam",
-        "sadya-kadala-payasam",
-        "sadya-pineapple-payasam",
-        "sadya-boli",
-        "sadya-pazham",
-        "sadya-pappadam"
-      ]
-    },
-    {
-      "title": "Biriyani Feast",
-      "note": "Biriyani, fry & sides",
-      "items": [
-        "welcome-lime-juice",
-        "biriyani-chicken-biriyani",
-        "chicken-chicken-65",
-        "beef-beef-fry",
-        "fish-fish-fry",
-        "salads-onion-tomato-curd-salad",
-        "salads-challas",
-        "pickles-mango-pickle",
-        "pickles-dates-pickle",
-        "desserts-fruit-salad",
-        "desserts-cassatta",
-        "desserts-cup-ice-cream",
-        "tea-ginger-tea"
-      ]
-    },
-    {
-      "title": "Grand Dinner",
-      "note": "Appam, roasts & desserts",
-      "items": [
-        "welcome-watermelon-juice",
-        "starters-chicken-cutlet",
-        "breads-palappam",
-        "breads-idiyappam",
-        "breads-ney-pathal",
-        "mutton-mutton-stew",
-        "duck-duck-roast",
-        "fish-fish-molee",
-        "rice-ghee-rice",
-        "chicken-chicken-roast",
-        "beef-beef-mappas",
-        "pork-pork-fry",
-        "salads-green-salad",
-        "pickles-mango-pickle",
-        "desserts-elaneer-pudding",
-        "desserts-gulab-jamun-with-ice-cream",
-        "tea-tulsi-tea"
-      ]
-    }
-  ],
-  "theme": {
-    "primary": "#C9A35B",
-    "accent": "#9E7A35",
-    "dark": "#540019"
-  },
-  "media": {
-    "heroSlides": [
-      {
-        "src": "video/hero-poster.webp",
-        "alt": "Bride and groom in a Kerala garden after their wedding"
-      }
-    ],
-    "about": [
-      {
-        "src": "styles/traditional.webp",
-        "alt": "Glass-roof wedding mandap with a golden Ganesha backdrop, red carpet aisle and floral pillars"
-      }
-    ],
-    "logoMark": "brand/logo-white.webp",
-    "logoWide": {
-      "onDark": "brand/logo-white.webp",
-      "onLight": "brand/logo-mark.webp"
-    },
-    "ogImage": "og-image.jpg",
-    "brandDir": "brand"
-  },
-  "seo": {
-    "title": "Event Management & Catering in Chemperi, Kannur | Eventiya",
-    "description": "Eventiya, Chemperi: event management, wedding planning & décor, stage and haldi sets, and catering (Kerala sadya, biriyani) across Kannur. WhatsApp us.",
-    "ogDescription": "Eventiya, Chemperi: event management, wedding planning & décor, stage and haldi sets, and catering (Kerala sadya, biriyani) across Kannur. WhatsApp us.",
-    "keywords": [
-      "event management Chemperi",
-      "event management in Kannur",
-      "best event management Kannur",
-      "best event management Chemperi",
-      "event planners Kannur",
-      "wedding planners Chemperi",
-      "wedding planner Kannur",
-      "wedding decoration Kannur",
-      "wedding decorators Chemperi",
-      "stage decoration Chemperi",
-      "stage decoration Kannur",
-      "mandap decoration Kannur",
-      "haldi decoration Kannur",
-      "mehendi decor Kannur",
-      "Christian wedding decor Kannur",
-      "reception stage decoration Kannur",
-      "catering Chemperi",
-      "catering services Kannur",
-      "Kerala sadya catering Kannur",
-      "biriyani catering Kannur",
-      "birthday party event management Kannur",
-      "event planners Sreekandapuram",
-      "event planners Thaliparamba",
-      "event planners Taliparamba",
-      "event planners Payyavoor",
-      "event planners Alakode",
-      "event planners Iritty"
-    ]
-  }
+  ]
 }
