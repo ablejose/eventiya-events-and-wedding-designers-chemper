@@ -1,9 +1,13 @@
 {
   "slug": "eventiya-events-and-wedding-designers-chemper",
   "name": "Eventiya Events And Wedding Designers",
-  "shortName": "Eventiya Events And Wedding Designers",
-  "descriptor": "Event Management",
+  "shortName": "Eventiya",
+  "descriptor": "Events & Wedding Designers",
+  "variant": "events",
+  "headline": "We create, you celebrate.",
+  "tagline": "We create… you celebrate. Weddings and events styled end to end in Chemperi, Kannur.",
   "address": "Pulikurumba - Puranjan Rd, Chemperi, Keralam 670632",
+  "street": "Pulikurumba - Puranjan Rd",
   "area": "Pulikurumba",
   "city": "Chemperi",
   "district": "Kannur",
@@ -14,6 +18,18 @@
     "lng": 75.55037209999999
   },
   "mapsLink": "https://maps.google.com/?cid=15260852315857112887",
+  "serviceAreas": [
+    "Chemperi",
+    "Sreekandapuram",
+    "Payyavoor",
+    "Alakode",
+    "Naduvil",
+    "Thaliparamba",
+    "Iritty",
+    "Irikkur",
+    "Mayyil",
+    "Kannur"
+  ],
   "phone": "+91 70252 93445",
   "whatsapp": "917025293445",
   "instagram": "https://www.instagram.com/eventiya_events_chemperi",
@@ -27,14 +43,1553 @@
       "name": "Deen Paul",
       "rating": 5,
       "quote": "Good work... Thanks eventiya events...."
+    },
+    {
+      "name": "Joseph Mathew",
+      "rating": 5
     }
   ],
   "gallery": [
-    "gallery/01.webp",
-    "gallery/02.webp",
-    "gallery/03.webp",
-    "gallery/04.webp",
-    "gallery/05.webp"
+    {
+      "src": "gallery/01.webp",
+      "alt": "Illuminated wedding entrance arch with a glowing floral tunnel at Chemperi Meadows"
+    },
+    {
+      "src": "gallery/02.webp",
+      "alt": "Banquet hall draped in gold with crystal chandeliers and a floral aisle, decorated by Eventiya"
+    },
+    {
+      "src": "gallery/03.webp",
+      "alt": "Evening wedding dining lawn with red rose centrepieces under string lights"
+    },
+    {
+      "src": "gallery/04.webp",
+      "alt": "White wedding stage decoration with cascading florals and fairy lights by Eventiya, Chemperi"
+    },
+    {
+      "src": "gallery/05.webp",
+      "alt": "White arched wedding entrance with chandeliers, florals and a welcome board"
+    },
+    {
+      "src": "gallery/06.webp",
+      "alt": "Courtyard canopy of fairy lights over yellow and purple drapes for an evening event"
+    },
+    {
+      "src": "gallery/07.webp",
+      "alt": "Kathakali artist and Mohiniyattam dancers with the bride and groom at a Kerala wedding"
+    },
+    {
+      "src": "gallery/08.webp",
+      "alt": "Couple on a blue-lit wedding reception stage with a white sofa and florals"
+    },
+    {
+      "src": "gallery/09.webp",
+      "alt": "Night welcome lawn with lit WELCOME blocks and an arch of string lights"
+    },
+    {
+      "src": "gallery/10.webp",
+      "alt": "Haldi decoration with marigold strings, umbrellas and brass urulis by Eventiya, Kannur"
+    },
+    {
+      "src": "gallery/11.webp",
+      "alt": "Carved wooden Ganesha wedding mandap with brass lamps and fern planters"
+    },
+    {
+      "src": "gallery/12.webp",
+      "alt": "Bride walking through a canopy of pink flowers with her family"
+    },
+    {
+      "src": "gallery/13.webp",
+      "alt": "Gold wedding welcome frame with the couple's portrait, brass lamps and florals"
+    }
   ],
-  "url": "https://eventiya-events-and-wedding-designe.vercel.app"
+  "url": "https://eventiyaevents.in",
+  "menu": [
+    {
+      "id": "welcome",
+      "title": "Welcome Drinks",
+      "image": "menu/welcome.webp",
+      "items": [
+        {
+          "id": "welcome-orange-juice",
+          "name": "Orange Juice",
+          "veg": true,
+          "image": "menu/items/welcome-orange-juice.webp"
+        },
+        {
+          "id": "welcome-watermelon-juice",
+          "name": "Watermelon Juice",
+          "veg": true,
+          "image": "menu/items/welcome-watermelon-juice.webp"
+        },
+        {
+          "id": "welcome-pineapple-juice",
+          "name": "Pineapple Juice",
+          "veg": true,
+          "image": "menu/items/welcome-pineapple-juice.webp"
+        },
+        {
+          "id": "welcome-grape-juice",
+          "name": "Grape Juice",
+          "veg": true,
+          "image": "menu/items/welcome-grape-juice.webp"
+        },
+        {
+          "id": "welcome-mosambi-juice",
+          "name": "Mosambi Juice",
+          "veg": true,
+          "image": "menu/items/welcome-mosambi-juice.webp"
+        },
+        {
+          "id": "welcome-mango-juice",
+          "name": "Mango Juice",
+          "veg": true,
+          "image": "menu/items/welcome-mango-juice.webp"
+        },
+        {
+          "id": "welcome-carrot-juice",
+          "name": "Carrot Juice",
+          "veg": true,
+          "image": "menu/items/welcome-carrot-juice.webp"
+        },
+        {
+          "id": "welcome-papaya-juice",
+          "name": "Papaya Juice",
+          "veg": true,
+          "image": "menu/items/welcome-papaya-juice.webp"
+        },
+        {
+          "id": "welcome-lime-juice",
+          "name": "Lime Juice",
+          "veg": true,
+          "image": "menu/items/welcome-lime-juice.webp"
+        },
+        {
+          "id": "welcome-mineral-water",
+          "name": "Mineral Water",
+          "veg": true,
+          "image": "menu/items/welcome-mineral-water.webp"
+        },
+        {
+          "id": "welcome-tang-orange",
+          "name": "Tang Orange",
+          "veg": true,
+          "image": "menu/items/welcome-tang-orange.webp"
+        }
+      ]
+    },
+    {
+      "id": "starters",
+      "title": "Snacks & Starters",
+      "image": "menu/starters.webp",
+      "items": [
+        {
+          "id": "starters-chicken-cutlet",
+          "name": "Chicken Cutlet",
+          "veg": false,
+          "image": "menu/items/starters-chicken-cutlet.webp"
+        },
+        {
+          "id": "starters-beef-cutlet",
+          "name": "Beef Cutlet",
+          "veg": false,
+          "image": "menu/items/starters-beef-cutlet.webp"
+        },
+        {
+          "id": "starters-chicken-roll",
+          "name": "Chicken Roll",
+          "veg": false,
+          "image": "menu/items/starters-chicken-roll.webp"
+        },
+        {
+          "id": "starters-chicken-lollipop",
+          "name": "Chicken Lollipop",
+          "veg": false,
+          "image": "menu/items/starters-chicken-lollipop.webp"
+        },
+        {
+          "id": "starters-samosa",
+          "name": "Samosa",
+          "veg": true,
+          "image": "menu/items/starters-samosa.webp"
+        },
+        {
+          "id": "starters-crab-claw",
+          "name": "Crab Claw",
+          "veg": false,
+          "image": "menu/items/starters-crab-claw.webp"
+        },
+        {
+          "id": "starters-sea-foods",
+          "name": "Sea Foods",
+          "veg": false,
+          "image": "menu/items/starters-sea-foods.webp"
+        },
+        {
+          "id": "starters-spring-rolls",
+          "name": "Spring Rolls",
+          "veg": true,
+          "image": "menu/items/starters-spring-rolls.webp"
+        },
+        {
+          "id": "starters-veg-cutlet",
+          "name": "Veg Cutlet",
+          "veg": true,
+          "image": "menu/items/starters-veg-cutlet.webp"
+        }
+      ]
+    },
+    {
+      "id": "soups",
+      "title": "Soups",
+      "image": "menu/soups.webp",
+      "items": [
+        {
+          "id": "soups-chicken-soup",
+          "name": "Chicken Soup",
+          "veg": false,
+          "image": "menu/items/soups-chicken-soup.webp"
+        },
+        {
+          "id": "soups-mutton-soup",
+          "name": "Mutton Soup",
+          "veg": false,
+          "image": "menu/items/soups-mutton-soup.webp"
+        },
+        {
+          "id": "soups-clear-soup",
+          "name": "Clear Soup",
+          "veg": true,
+          "image": "menu/items/soups-clear-soup.webp"
+        },
+        {
+          "id": "soups-sweet-corn-chicken-soup",
+          "name": "Sweet Corn Chicken Soup",
+          "veg": false,
+          "image": "menu/items/soups-sweet-corn-chicken-soup.webp"
+        },
+        {
+          "id": "soups-veg-soup",
+          "name": "Veg Soup",
+          "veg": true,
+          "image": "menu/items/soups-veg-soup.webp"
+        },
+        {
+          "id": "soups-tomato-soup",
+          "name": "Tomato Soup",
+          "veg": true,
+          "image": "menu/items/soups-tomato-soup.webp"
+        }
+      ]
+    },
+    {
+      "id": "breads",
+      "title": "Breads & Dosas",
+      "image": "menu/breads.webp",
+      "items": [
+        {
+          "id": "breads-palappam",
+          "name": "Palappam",
+          "veg": true,
+          "image": "menu/items/breads-palappam.webp"
+        },
+        {
+          "id": "breads-idiyappam",
+          "name": "Idiyappam",
+          "veg": true,
+          "image": "menu/items/breads-idiyappam.webp"
+        },
+        {
+          "id": "breads-kallappam",
+          "name": "Kallappam",
+          "veg": true,
+          "image": "menu/items/breads-kallappam.webp"
+        },
+        {
+          "id": "breads-pathiri",
+          "name": "Pathiri",
+          "veg": true,
+          "image": "menu/items/breads-pathiri.webp"
+        },
+        {
+          "id": "breads-ney-pathal",
+          "name": "Ney Pathal",
+          "veg": true,
+          "image": "menu/items/breads-ney-pathal.webp"
+        },
+        {
+          "id": "breads-porotta",
+          "name": "Porotta",
+          "veg": true,
+          "image": "menu/items/breads-porotta.webp"
+        },
+        {
+          "id": "breads-wheat-paratha",
+          "name": "Wheat Paratha",
+          "veg": true,
+          "image": "menu/items/breads-wheat-paratha.webp"
+        },
+        {
+          "id": "breads-chappathi",
+          "name": "Chappathi",
+          "veg": true,
+          "image": "menu/items/breads-chappathi.webp"
+        },
+        {
+          "id": "breads-thenga-pathal",
+          "name": "Thenga Pathal",
+          "veg": true,
+          "image": "menu/items/breads-thenga-pathal.webp"
+        },
+        {
+          "id": "breads-bhattura",
+          "name": "Bhattura",
+          "veg": true,
+          "image": "menu/items/breads-bhattura.webp"
+        },
+        {
+          "id": "breads-naan",
+          "name": "Naan",
+          "veg": true,
+          "image": "menu/items/breads-naan.webp"
+        },
+        {
+          "id": "breads-rumali-roti",
+          "name": "Rumali Roti",
+          "veg": true,
+          "image": "menu/items/breads-rumali-roti.webp"
+        },
+        {
+          "id": "breads-coin-porotta",
+          "name": "Coin Porotta",
+          "veg": true,
+          "image": "menu/items/breads-coin-porotta.webp"
+        },
+        {
+          "id": "breads-coin-chapathi",
+          "name": "Coin Chapathi",
+          "veg": true,
+          "image": "menu/items/breads-coin-chapathi.webp"
+        },
+        {
+          "id": "breads-thattu-dosa",
+          "name": "Thattu Dosa",
+          "veg": true,
+          "image": "menu/items/breads-thattu-dosa.webp"
+        },
+        {
+          "id": "breads-masala-dosa",
+          "name": "Masala Dosa",
+          "veg": true,
+          "image": "menu/items/breads-masala-dosa.webp"
+        },
+        {
+          "id": "breads-ghee-roast-dosa",
+          "name": "Ghee Roast Dosa",
+          "veg": true,
+          "image": "menu/items/breads-ghee-roast-dosa.webp"
+        },
+        {
+          "id": "breads-egg-dosa",
+          "name": "Egg Dosa",
+          "veg": false,
+          "image": "menu/items/breads-egg-dosa.webp"
+        },
+        {
+          "id": "breads-onion-dosa",
+          "name": "Onion Dosa",
+          "veg": true,
+          "image": "menu/items/breads-onion-dosa.webp"
+        }
+      ]
+    },
+    {
+      "id": "biriyani",
+      "title": "Biriyani",
+      "image": "menu/biriyani.webp",
+      "items": [
+        {
+          "id": "biriyani-mutton-biriyani",
+          "name": "Mutton Biriyani",
+          "veg": false,
+          "image": "menu/items/biriyani-mutton-biriyani.webp"
+        },
+        {
+          "id": "biriyani-chicken-biriyani",
+          "name": "Chicken Biriyani",
+          "veg": false,
+          "image": "menu/items/biriyani-chicken-biriyani.webp"
+        },
+        {
+          "id": "biriyani-beef-biriyani",
+          "name": "Beef Biriyani",
+          "veg": false,
+          "image": "menu/items/biriyani-beef-biriyani.webp"
+        },
+        {
+          "id": "biriyani-fish-biriyani",
+          "name": "Fish Biriyani",
+          "veg": false,
+          "image": "menu/items/biriyani-fish-biriyani.webp"
+        },
+        {
+          "id": "biriyani-veg-biriyani",
+          "name": "Veg Biriyani",
+          "veg": true,
+          "image": "menu/items/biriyani-veg-biriyani.webp"
+        },
+        {
+          "id": "biriyani-thalasseri-dum-biriyani",
+          "name": "Thalasseri Dum Biriyani",
+          "veg": true,
+          "image": "menu/items/biriyani-thalasseri-dum-biriyani.webp"
+        },
+        {
+          "id": "biriyani-chef-s-special-biriyani",
+          "name": "Chef's Special Biriyani",
+          "veg": true,
+          "image": "menu/items/biriyani-chef-s-special-biriyani.webp"
+        }
+      ]
+    },
+    {
+      "id": "rice",
+      "title": "Rice",
+      "image": "menu/rice.webp",
+      "items": [
+        {
+          "id": "rice-veg-pulavu",
+          "name": "Veg Pulavu",
+          "veg": true,
+          "image": "menu/items/rice-veg-pulavu.webp"
+        },
+        {
+          "id": "rice-veg-fried-rice",
+          "name": "Veg Fried Rice",
+          "veg": true,
+          "image": "menu/items/rice-veg-fried-rice.webp"
+        },
+        {
+          "id": "rice-chicken-fried-rice",
+          "name": "Chicken Fried Rice",
+          "veg": false,
+          "image": "menu/items/rice-chicken-fried-rice.webp"
+        },
+        {
+          "id": "rice-egg-fried-rice",
+          "name": "Egg Fried Rice",
+          "veg": false,
+          "image": "menu/items/rice-egg-fried-rice.webp"
+        },
+        {
+          "id": "rice-ghee-rice",
+          "name": "Ghee Rice",
+          "veg": true,
+          "image": "menu/items/rice-ghee-rice.webp"
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "title": "Chicken",
+      "image": "menu/chicken.webp",
+      "items": [
+        {
+          "id": "chicken-chicken-mappas",
+          "name": "Chicken Mappas",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-mappas.webp"
+        },
+        {
+          "id": "chicken-chicken-stew",
+          "name": "Chicken Stew",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-stew.webp"
+        },
+        {
+          "id": "chicken-chicken-curry",
+          "name": "Chicken Curry",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-curry.webp"
+        },
+        {
+          "id": "chicken-chicken-roast",
+          "name": "Chicken Roast",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-roast.webp"
+        },
+        {
+          "id": "chicken-chicken-fry",
+          "name": "Chicken Fry",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-fry.webp"
+        },
+        {
+          "id": "chicken-butter-chicken",
+          "name": "Butter Chicken",
+          "veg": false,
+          "image": "menu/items/chicken-butter-chicken.webp"
+        },
+        {
+          "id": "chicken-chicken-65",
+          "name": "Chicken 65",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-65.webp"
+        },
+        {
+          "id": "chicken-pepper-chicken",
+          "name": "Pepper Chicken",
+          "veg": false,
+          "image": "menu/items/chicken-pepper-chicken.webp"
+        },
+        {
+          "id": "chicken-grilled-chicken",
+          "name": "Grilled Chicken",
+          "veg": false,
+          "image": "menu/items/chicken-grilled-chicken.webp"
+        },
+        {
+          "id": "chicken-chicken-tikka",
+          "name": "Chicken Tikka",
+          "veg": false,
+          "image": "menu/items/chicken-chicken-tikka.webp"
+        }
+      ]
+    },
+    {
+      "id": "mutton",
+      "title": "Mutton",
+      "image": "menu/mutton.webp",
+      "items": [
+        {
+          "id": "mutton-mutton-mappas",
+          "name": "Mutton Mappas",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-mappas.webp"
+        },
+        {
+          "id": "mutton-mutton-stew",
+          "name": "Mutton Stew",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-stew.webp"
+        },
+        {
+          "id": "mutton-mutton-roast",
+          "name": "Mutton Roast",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-roast.webp"
+        },
+        {
+          "id": "mutton-mutton-masala",
+          "name": "Mutton Masala",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-masala.webp"
+        },
+        {
+          "id": "mutton-mutton-chaps",
+          "name": "Mutton Chaps",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-chaps.webp"
+        },
+        {
+          "id": "mutton-mutton-peralan",
+          "name": "Mutton Peralan",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-peralan.webp"
+        },
+        {
+          "id": "mutton-mutton-pepper-fry",
+          "name": "Mutton Pepper Fry",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-pepper-fry.webp"
+        },
+        {
+          "id": "mutton-mutton-curry",
+          "name": "Mutton Curry",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-curry.webp"
+        },
+        {
+          "id": "mutton-mutton-kuruma",
+          "name": "Mutton Kuruma",
+          "veg": false,
+          "image": "menu/items/mutton-mutton-kuruma.webp"
+        }
+      ]
+    },
+    {
+      "id": "beef",
+      "title": "Beef",
+      "image": "menu/beef.webp",
+      "items": [
+        {
+          "id": "beef-beef-mappas",
+          "name": "Beef Mappas",
+          "veg": false,
+          "image": "menu/items/beef-beef-mappas.webp"
+        },
+        {
+          "id": "beef-beef-stew",
+          "name": "Beef Stew",
+          "veg": false,
+          "image": "menu/items/beef-beef-stew.webp"
+        },
+        {
+          "id": "beef-beef-fry",
+          "name": "Beef Fry",
+          "veg": false,
+          "image": "menu/items/beef-beef-fry.webp"
+        },
+        {
+          "id": "beef-beef-peralan",
+          "name": "Beef Peralan",
+          "veg": false,
+          "image": "menu/items/beef-beef-peralan.webp"
+        },
+        {
+          "id": "beef-beef-curry",
+          "name": "Beef Curry",
+          "veg": false,
+          "image": "menu/items/beef-beef-curry.webp"
+        },
+        {
+          "id": "beef-beef-roast",
+          "name": "Beef Roast",
+          "veg": false,
+          "image": "menu/items/beef-beef-roast.webp"
+        },
+        {
+          "id": "beef-beef-chilly",
+          "name": "Beef Chilly",
+          "veg": false,
+          "image": "menu/items/beef-beef-chilly.webp"
+        }
+      ]
+    },
+    {
+      "id": "pork",
+      "title": "Pork",
+      "image": "menu/pork.webp",
+      "items": [
+        {
+          "id": "pork-pork-vindaloo",
+          "name": "Pork Vindaloo",
+          "veg": false,
+          "image": "menu/items/pork-pork-vindaloo.webp"
+        },
+        {
+          "id": "pork-pork-fry",
+          "name": "Pork Fry",
+          "veg": false,
+          "image": "menu/items/pork-pork-fry.webp"
+        },
+        {
+          "id": "pork-pork-stew",
+          "name": "Pork Stew",
+          "veg": false,
+          "image": "menu/items/pork-pork-stew.webp"
+        }
+      ]
+    },
+    {
+      "id": "duck",
+      "title": "Duck",
+      "image": "menu/duck.webp",
+      "items": [
+        {
+          "id": "duck-duck-mappas",
+          "name": "Duck Mappas",
+          "veg": false,
+          "image": "menu/items/duck-duck-mappas.webp"
+        },
+        {
+          "id": "duck-duck-roast",
+          "name": "Duck Roast",
+          "veg": false,
+          "image": "menu/items/duck-duck-roast.webp"
+        },
+        {
+          "id": "duck-duck-curry",
+          "name": "Duck Curry",
+          "veg": false,
+          "image": "menu/items/duck-duck-curry.webp"
+        }
+      ]
+    },
+    {
+      "id": "fish",
+      "title": "Fish & Seafood",
+      "image": "menu/fish.webp",
+      "items": [
+        {
+          "id": "fish-fish-curry",
+          "name": "Fish Curry",
+          "veg": false,
+          "image": "menu/items/fish-fish-curry.webp"
+        },
+        {
+          "id": "fish-fish-fry",
+          "name": "Fish Fry",
+          "veg": false,
+          "image": "menu/items/fish-fish-fry.webp"
+        },
+        {
+          "id": "fish-fish-pollichath",
+          "name": "Fish Pollichath",
+          "veg": false,
+          "image": "menu/items/fish-fish-pollichath.webp"
+        },
+        {
+          "id": "fish-fish-masala",
+          "name": "Fish Masala",
+          "veg": false,
+          "image": "menu/items/fish-fish-masala.webp"
+        },
+        {
+          "id": "fish-fish-molee",
+          "name": "Fish Molee",
+          "veg": false,
+          "image": "menu/items/fish-fish-molee.webp"
+        },
+        {
+          "id": "fish-kozhuva-fry",
+          "name": "Kozhuva Fry",
+          "veg": false,
+          "image": "menu/items/fish-kozhuva-fry.webp"
+        },
+        {
+          "id": "fish-koonthal-fry",
+          "name": "Koonthal Fry",
+          "veg": false,
+          "image": "menu/items/fish-koonthal-fry.webp"
+        },
+        {
+          "id": "fish-koonthal-roast",
+          "name": "Koonthal Roast",
+          "veg": false,
+          "image": "menu/items/fish-koonthal-roast.webp"
+        },
+        {
+          "id": "fish-koonthal-masala",
+          "name": "Koonthal Masala",
+          "veg": false,
+          "image": "menu/items/fish-koonthal-masala.webp"
+        },
+        {
+          "id": "fish-prawns-fry",
+          "name": "Prawns Fry",
+          "veg": false,
+          "image": "menu/items/fish-prawns-fry.webp"
+        },
+        {
+          "id": "fish-prawn-roast",
+          "name": "Prawn Roast",
+          "veg": false,
+          "image": "menu/items/fish-prawn-roast.webp"
+        },
+        {
+          "id": "fish-prawns-masala",
+          "name": "Prawns Masala",
+          "veg": false,
+          "image": "menu/items/fish-prawns-masala.webp"
+        }
+      ]
+    },
+    {
+      "id": "salads",
+      "title": "Salads",
+      "image": "menu/salads.webp",
+      "items": [
+        {
+          "id": "salads-challas",
+          "name": "Challas",
+          "veg": true,
+          "image": "menu/items/salads-challas.webp"
+        },
+        {
+          "id": "salads-green-salad",
+          "name": "Green Salad",
+          "veg": true,
+          "image": "menu/items/salads-green-salad.webp"
+        },
+        {
+          "id": "salads-pineapple-kandhari-salad",
+          "name": "Pineapple Kandhari Salad",
+          "veg": true,
+          "image": "menu/items/salads-pineapple-kandhari-salad.webp"
+        },
+        {
+          "id": "salads-onion-tomato-curd-salad",
+          "name": "Onion Tomato Curd Salad",
+          "veg": true,
+          "image": "menu/items/salads-onion-tomato-curd-salad.webp"
+        },
+        {
+          "id": "salads-sprout-salad",
+          "name": "Sprout Salad",
+          "veg": true,
+          "image": "menu/items/salads-sprout-salad.webp"
+        },
+        {
+          "id": "salads-coleslaw-salad",
+          "name": "Coleslaw Salad",
+          "veg": true,
+          "image": "menu/items/salads-coleslaw-salad.webp"
+        },
+        {
+          "id": "salads-cucumber-tomato-salad",
+          "name": "Cucumber Tomato Salad",
+          "veg": true,
+          "image": "menu/items/salads-cucumber-tomato-salad.webp"
+        },
+        {
+          "id": "salads-mango-salad",
+          "name": "Mango Salad",
+          "veg": true,
+          "image": "menu/items/salads-mango-salad.webp"
+        }
+      ]
+    },
+    {
+      "id": "pickles",
+      "title": "Pickles",
+      "image": "menu/pickles.webp",
+      "items": [
+        {
+          "id": "pickles-mango-pickle",
+          "name": "Mango Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-mango-pickle.webp"
+        },
+        {
+          "id": "pickles-kismis-pickle",
+          "name": "Kismis Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-kismis-pickle.webp"
+        },
+        {
+          "id": "pickles-lemon-pickle",
+          "name": "Lemon Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-lemon-pickle.webp"
+        },
+        {
+          "id": "pickles-beetroot-pickle",
+          "name": "Beetroot Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-beetroot-pickle.webp"
+        },
+        {
+          "id": "pickles-dates-pickle",
+          "name": "Dates Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-dates-pickle.webp"
+        },
+        {
+          "id": "pickles-mixed-pickle",
+          "name": "Mixed Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-mixed-pickle.webp"
+        },
+        {
+          "id": "pickles-pineapple-pickle",
+          "name": "Pineapple Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-pineapple-pickle.webp"
+        },
+        {
+          "id": "pickles-chilly-pickle",
+          "name": "Chilly Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-chilly-pickle.webp"
+        },
+        {
+          "id": "pickles-chena-pickle",
+          "name": "Chena Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-chena-pickle.webp"
+        },
+        {
+          "id": "pickles-papaya-pickle",
+          "name": "Papaya Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-papaya-pickle.webp"
+        },
+        {
+          "id": "pickles-gooseberry-pickle",
+          "name": "Gooseberry Pickle",
+          "veg": true,
+          "image": "menu/items/pickles-gooseberry-pickle.webp"
+        }
+      ]
+    },
+    {
+      "id": "sadya",
+      "title": "Kerala Sadya",
+      "image": "menu/sadya.webp",
+      "items": [
+        {
+          "id": "sadya-salt",
+          "name": "Salt",
+          "veg": true,
+          "image": "menu/items/sadya-salt.webp"
+        },
+        {
+          "id": "sadya-ghee",
+          "name": "Ghee",
+          "veg": true,
+          "image": "menu/items/sadya-ghee.webp"
+        },
+        {
+          "id": "sadya-varutha-upperi",
+          "name": "Varutha Upperi",
+          "veg": true,
+          "image": "menu/items/sadya-varutha-upperi.webp"
+        },
+        {
+          "id": "sadya-sharkkara-upperi",
+          "name": "Sharkkara Upperi",
+          "veg": true,
+          "image": "menu/items/sadya-sharkkara-upperi.webp"
+        },
+        {
+          "id": "sadya-naranga-achar",
+          "name": "Naranga Achar",
+          "veg": true,
+          "image": "menu/items/sadya-naranga-achar.webp"
+        },
+        {
+          "id": "sadya-manga-achar",
+          "name": "Manga Achar",
+          "veg": true,
+          "image": "menu/items/sadya-manga-achar.webp"
+        },
+        {
+          "id": "sadya-inchi-curry",
+          "name": "Inchi Curry",
+          "veg": true,
+          "image": "menu/items/sadya-inchi-curry.webp"
+        },
+        {
+          "id": "sadya-aviyal",
+          "name": "Aviyal",
+          "veg": true,
+          "image": "menu/items/sadya-aviyal.webp"
+        },
+        {
+          "id": "sadya-beans-poriyal",
+          "name": "Beans Poriyal",
+          "veg": true,
+          "image": "menu/items/sadya-beans-poriyal.webp"
+        },
+        {
+          "id": "sadya-kichadi",
+          "name": "Kichadi",
+          "veg": true,
+          "image": "menu/items/sadya-kichadi.webp"
+        },
+        {
+          "id": "sadya-pavakka-kichadi",
+          "name": "Pavakka Kichadi",
+          "veg": true,
+          "image": "menu/items/sadya-pavakka-kichadi.webp"
+        },
+        {
+          "id": "sadya-beetroot-pachadi",
+          "name": "Beetroot Pachadi",
+          "veg": true,
+          "image": "menu/items/sadya-beetroot-pachadi.webp"
+        },
+        {
+          "id": "sadya-pineapple-pachadi",
+          "name": "Pineapple Pachadi",
+          "veg": true,
+          "image": "menu/items/sadya-pineapple-pachadi.webp"
+        },
+        {
+          "id": "sadya-koottu-curry",
+          "name": "Koottu Curry",
+          "veg": true,
+          "image": "menu/items/sadya-koottu-curry.webp"
+        },
+        {
+          "id": "sadya-olan",
+          "name": "Olan",
+          "veg": true,
+          "image": "menu/items/sadya-olan.webp"
+        },
+        {
+          "id": "sadya-kalan",
+          "name": "Kalan",
+          "veg": true,
+          "image": "menu/items/sadya-kalan.webp"
+        },
+        {
+          "id": "sadya-mezhukkupuratti",
+          "name": "Mezhukkupuratti",
+          "veg": true,
+          "image": "menu/items/sadya-mezhukkupuratti.webp"
+        },
+        {
+          "id": "sadya-madhura-curry",
+          "name": "Madhura Curry",
+          "veg": true,
+          "image": "menu/items/sadya-madhura-curry.webp"
+        },
+        {
+          "id": "sadya-theeyal",
+          "name": "Theeyal",
+          "veg": true,
+          "image": "menu/items/sadya-theeyal.webp"
+        },
+        {
+          "id": "sadya-thenga-chammandhi",
+          "name": "Thenga Chammandhi",
+          "veg": true,
+          "image": "menu/items/sadya-thenga-chammandhi.webp"
+        },
+        {
+          "id": "sadya-erisseri",
+          "name": "Erisseri",
+          "veg": true,
+          "image": "menu/items/sadya-erisseri.webp"
+        },
+        {
+          "id": "sadya-pulisseri",
+          "name": "Pulisseri",
+          "veg": true,
+          "image": "menu/items/sadya-pulisseri.webp"
+        },
+        {
+          "id": "sadya-matta-choru",
+          "name": "Matta Choru",
+          "veg": true,
+          "image": "menu/items/sadya-matta-choru.webp"
+        },
+        {
+          "id": "sadya-ponni-rice",
+          "name": "Ponni Rice",
+          "veg": true,
+          "image": "menu/items/sadya-ponni-rice.webp"
+        },
+        {
+          "id": "sadya-parippu",
+          "name": "Parippu",
+          "veg": true,
+          "image": "menu/items/sadya-parippu.webp"
+        },
+        {
+          "id": "sadya-sambar",
+          "name": "Sambar",
+          "veg": true,
+          "image": "menu/items/sadya-sambar.webp"
+        },
+        {
+          "id": "sadya-rasam",
+          "name": "Rasam",
+          "veg": true,
+          "image": "menu/items/sadya-rasam.webp"
+        },
+        {
+          "id": "sadya-moru-kachiyath",
+          "name": "Moru Kachiyath",
+          "veg": true,
+          "image": "menu/items/sadya-moru-kachiyath.webp"
+        },
+        {
+          "id": "sadya-moru",
+          "name": "Moru",
+          "veg": true,
+          "image": "menu/items/sadya-moru.webp"
+        },
+        {
+          "id": "sadya-ada-payasam",
+          "name": "Ada Payasam",
+          "veg": true,
+          "image": "menu/items/sadya-ada-payasam.webp"
+        },
+        {
+          "id": "sadya-paal-payasam",
+          "name": "Paal Payasam",
+          "veg": true,
+          "image": "menu/items/sadya-paal-payasam.webp"
+        },
+        {
+          "id": "sadya-semiya-payasam",
+          "name": "Semiya Payasam",
+          "veg": true,
+          "image": "menu/items/sadya-semiya-payasam.webp"
+        },
+        {
+          "id": "sadya-cherupayar-payasam",
+          "name": "Cherupayar Payasam",
+          "veg": true,
+          "image": "menu/items/sadya-cherupayar-payasam.webp"
+        },
+        {
+          "id": "sadya-kadala-payasam",
+          "name": "Kadala Payasam",
+          "veg": true,
+          "image": "menu/items/sadya-kadala-payasam.webp"
+        },
+        {
+          "id": "sadya-pineapple-payasam",
+          "name": "Pineapple Payasam",
+          "veg": true,
+          "image": "menu/items/sadya-pineapple-payasam.webp"
+        },
+        {
+          "id": "sadya-boli",
+          "name": "Boli",
+          "veg": true,
+          "image": "menu/items/sadya-boli.webp"
+        },
+        {
+          "id": "sadya-pazham",
+          "name": "Pazham",
+          "veg": true,
+          "image": "menu/items/sadya-pazham.webp"
+        },
+        {
+          "id": "sadya-pappadam",
+          "name": "Pappadam",
+          "veg": true,
+          "image": "menu/items/sadya-pappadam.webp"
+        }
+      ]
+    },
+    {
+      "id": "desserts",
+      "title": "Desserts & Payasam",
+      "image": "menu/desserts.webp",
+      "items": [
+        {
+          "id": "desserts-fruit-salad",
+          "name": "Fruit Salad",
+          "veg": true,
+          "image": "menu/items/desserts-fruit-salad.webp"
+        },
+        {
+          "id": "desserts-elaneer-pudding",
+          "name": "Elaneer Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-elaneer-pudding.webp"
+        },
+        {
+          "id": "desserts-caramel-pudding",
+          "name": "Caramel Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-caramel-pudding.webp"
+        },
+        {
+          "id": "desserts-chocolate-pudding",
+          "name": "Chocolate Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-chocolate-pudding.webp"
+        },
+        {
+          "id": "desserts-dates-pudding",
+          "name": "Dates Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-dates-pudding.webp"
+        },
+        {
+          "id": "desserts-pineapple-pudding",
+          "name": "Pineapple Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-pineapple-pudding.webp"
+        },
+        {
+          "id": "desserts-marble-pudding",
+          "name": "Marble Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-marble-pudding.webp"
+        },
+        {
+          "id": "desserts-pista-pudding",
+          "name": "Pista Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-pista-pudding.webp"
+        },
+        {
+          "id": "desserts-bread-pudding",
+          "name": "Bread Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-bread-pudding.webp"
+        },
+        {
+          "id": "desserts-strawberry-pudding",
+          "name": "Strawberry Pudding",
+          "veg": true,
+          "image": "menu/items/desserts-strawberry-pudding.webp"
+        },
+        {
+          "id": "desserts-gulab-jamun-with-ice-cream",
+          "name": "Gulab Jamun with Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-gulab-jamun-with-ice-cream.webp"
+        },
+        {
+          "id": "desserts-cassatta",
+          "name": "Cassatta",
+          "veg": true,
+          "image": "menu/items/desserts-cassatta.webp"
+        },
+        {
+          "id": "desserts-sundae-ice-cream",
+          "name": "Sundae Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-sundae-ice-cream.webp"
+        },
+        {
+          "id": "desserts-cup-ice-cream",
+          "name": "Cup Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-cup-ice-cream.webp"
+        },
+        {
+          "id": "desserts-vanilla-ice-cream",
+          "name": "Vanilla Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-vanilla-ice-cream.webp"
+        },
+        {
+          "id": "desserts-spanish-delight",
+          "name": "Spanish Delight",
+          "veg": true,
+          "image": "menu/items/desserts-spanish-delight.webp"
+        },
+        {
+          "id": "desserts-mango-ice-cream",
+          "name": "Mango Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-mango-ice-cream.webp"
+        },
+        {
+          "id": "desserts-strawberry-ice-cream",
+          "name": "Strawberry Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-strawberry-ice-cream.webp"
+        },
+        {
+          "id": "desserts-chocolate-ice-cream",
+          "name": "Chocolate Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-chocolate-ice-cream.webp"
+        },
+        {
+          "id": "desserts-carrot-halwa-with-ice-cream",
+          "name": "Carrot Halwa with Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-carrot-halwa-with-ice-cream.webp"
+        },
+        {
+          "id": "desserts-brownie-with-ice-cream",
+          "name": "Brownie with Ice Cream",
+          "veg": true,
+          "image": "menu/items/desserts-brownie-with-ice-cream.webp"
+        },
+        {
+          "id": "desserts-jilebi",
+          "name": "Jilebi",
+          "veg": true,
+          "image": "menu/items/desserts-jilebi.webp"
+        },
+        {
+          "id": "desserts-italian-delight",
+          "name": "Italian Delight",
+          "veg": true,
+          "image": "menu/items/desserts-italian-delight.webp"
+        },
+        {
+          "id": "desserts-paal-payasam",
+          "name": "Paal Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-paal-payasam.webp"
+        },
+        {
+          "id": "desserts-ada-payasam",
+          "name": "Ada Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-ada-payasam.webp"
+        },
+        {
+          "id": "desserts-kadala-payasam",
+          "name": "Kadala Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-kadala-payasam.webp"
+        },
+        {
+          "id": "desserts-semiya-payasam",
+          "name": "Semiya Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-semiya-payasam.webp"
+        },
+        {
+          "id": "desserts-cherupayar-payasam",
+          "name": "Cherupayar Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-cherupayar-payasam.webp"
+        },
+        {
+          "id": "desserts-pineapple-payasam",
+          "name": "Pineapple Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-pineapple-payasam.webp"
+        },
+        {
+          "id": "desserts-palada-payasam",
+          "name": "Palada Payasam",
+          "veg": true,
+          "image": "menu/items/desserts-palada-payasam.webp"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "title": "Live Counters",
+      "image": "menu/live.webp",
+      "items": [
+        {
+          "id": "live-popcorn",
+          "name": "Popcorn",
+          "veg": true,
+          "image": "menu/items/live-popcorn.webp"
+        },
+        {
+          "id": "live-cotton-candy",
+          "name": "Cotton Candy",
+          "veg": true,
+          "image": "menu/items/live-cotton-candy.webp"
+        },
+        {
+          "id": "live-chocolate-fountain",
+          "name": "Chocolate Fountain",
+          "veg": true,
+          "image": "menu/items/live-chocolate-fountain.webp"
+        }
+      ]
+    },
+    {
+      "id": "tea",
+      "title": "Herbal Teas",
+      "image": "menu/tea.webp",
+      "items": [
+        {
+          "id": "tea-black-tea",
+          "name": "Black Tea",
+          "veg": true,
+          "image": "menu/items/tea-black-tea.webp"
+        },
+        {
+          "id": "tea-green-tea",
+          "name": "Green Tea",
+          "veg": true,
+          "image": "menu/items/tea-green-tea.webp"
+        },
+        {
+          "id": "tea-peppermint-tea",
+          "name": "Peppermint tea",
+          "veg": true,
+          "image": "menu/items/tea-peppermint-tea.webp"
+        },
+        {
+          "id": "tea-ginger-tea",
+          "name": "Ginger tea",
+          "veg": true,
+          "image": "menu/items/tea-ginger-tea.webp"
+        },
+        {
+          "id": "tea-cinnamon-tea",
+          "name": "Cinnamon tea",
+          "veg": true,
+          "image": "menu/items/tea-cinnamon-tea.webp"
+        },
+        {
+          "id": "tea-lemongrass-tea",
+          "name": "Lemongrass tea",
+          "veg": true,
+          "image": "menu/items/tea-lemongrass-tea.webp"
+        },
+        {
+          "id": "tea-tulsi-tea",
+          "name": "Tulsi tea",
+          "veg": true,
+          "image": "menu/items/tea-tulsi-tea.webp"
+        },
+        {
+          "id": "tea-rosemary-tea",
+          "name": "Rosemary tea",
+          "veg": true,
+          "image": "menu/items/tea-rosemary-tea.webp"
+        },
+        {
+          "id": "tea-hibiscus-flower-tea",
+          "name": "Hibiscus flower tea",
+          "veg": true,
+          "image": "menu/items/tea-hibiscus-flower-tea.webp"
+        },
+        {
+          "id": "tea-rose-tea",
+          "name": "Rose tea",
+          "veg": true,
+          "image": "menu/items/tea-rose-tea.webp"
+        },
+        {
+          "id": "tea-cardamom-tea",
+          "name": "Cardamom Tea",
+          "veg": true,
+          "image": "menu/items/tea-cardamom-tea.webp"
+        }
+      ]
+    }
+  ],
+  "menuPresets": [
+    {
+      "title": "Traditional Sadya",
+      "note": "Banana-leaf feast",
+      "items": [
+        "sadya-salt",
+        "sadya-ghee",
+        "sadya-varutha-upperi",
+        "sadya-sharkkara-upperi",
+        "sadya-naranga-achar",
+        "sadya-manga-achar",
+        "sadya-inchi-curry",
+        "sadya-aviyal",
+        "sadya-beans-poriyal",
+        "sadya-kichadi",
+        "sadya-pavakka-kichadi",
+        "sadya-beetroot-pachadi",
+        "sadya-pineapple-pachadi",
+        "sadya-koottu-curry",
+        "sadya-olan",
+        "sadya-kalan",
+        "sadya-mezhukkupuratti",
+        "sadya-madhura-curry",
+        "sadya-theeyal",
+        "sadya-thenga-chammandhi",
+        "sadya-erisseri",
+        "sadya-pulisseri",
+        "sadya-matta-choru",
+        "sadya-ponni-rice",
+        "sadya-parippu",
+        "sadya-sambar",
+        "sadya-rasam",
+        "sadya-moru-kachiyath",
+        "sadya-moru",
+        "sadya-ada-payasam",
+        "sadya-paal-payasam",
+        "sadya-semiya-payasam",
+        "sadya-cherupayar-payasam",
+        "sadya-kadala-payasam",
+        "sadya-pineapple-payasam",
+        "sadya-boli",
+        "sadya-pazham",
+        "sadya-pappadam"
+      ]
+    },
+    {
+      "title": "Biriyani Feast",
+      "note": "Biriyani, fry & sides",
+      "items": [
+        "welcome-lime-juice",
+        "biriyani-chicken-biriyani",
+        "chicken-chicken-65",
+        "beef-beef-fry",
+        "fish-fish-fry",
+        "salads-onion-tomato-curd-salad",
+        "salads-challas",
+        "pickles-mango-pickle",
+        "pickles-dates-pickle",
+        "desserts-fruit-salad",
+        "desserts-cassatta",
+        "desserts-cup-ice-cream",
+        "tea-ginger-tea"
+      ]
+    },
+    {
+      "title": "Grand Dinner",
+      "note": "Appam, roasts & desserts",
+      "items": [
+        "welcome-watermelon-juice",
+        "starters-chicken-cutlet",
+        "breads-palappam",
+        "breads-idiyappam",
+        "breads-ney-pathal",
+        "mutton-mutton-stew",
+        "duck-duck-roast",
+        "fish-fish-molee",
+        "rice-ghee-rice",
+        "chicken-chicken-roast",
+        "beef-beef-mappas",
+        "pork-pork-fry",
+        "salads-green-salad",
+        "pickles-mango-pickle",
+        "desserts-elaneer-pudding",
+        "desserts-gulab-jamun-with-ice-cream",
+        "tea-tulsi-tea"
+      ]
+    }
+  ],
+  "theme": {
+    "primary": "#C9A35B",
+    "accent": "#9E7A35",
+    "dark": "#540019"
+  },
+  "media": {
+    "heroSlides": [
+      {
+        "src": "video/hero-poster.webp",
+        "alt": "Bride and groom in a Kerala garden after their wedding"
+      }
+    ],
+    "about": [
+      {
+        "src": "styles/traditional.webp",
+        "alt": "Glass-roof wedding mandap with a golden Ganesha backdrop, red carpet aisle and floral pillars"
+      }
+    ],
+    "logoMark": "brand/logo-white.webp",
+    "logoWide": {
+      "onDark": "brand/logo-white.webp",
+      "onLight": "brand/logo-mark.webp"
+    },
+    "ogImage": "og-image.jpg",
+    "brandDir": "brand"
+  },
+  "seo": {
+    "title": "Event Management & Catering in Chemperi, Kannur | Eventiya",
+    "description": "Eventiya, Chemperi: event management, wedding planning & décor, stage and haldi sets, and catering (Kerala sadya, biriyani) across Kannur. WhatsApp us.",
+    "ogDescription": "Eventiya, Chemperi: event management, wedding planning & décor, stage and haldi sets, and catering (Kerala sadya, biriyani) across Kannur. WhatsApp us.",
+    "keywords": [
+      "event management Chemperi",
+      "event management in Kannur",
+      "best event management Kannur",
+      "best event management Chemperi",
+      "event planners Kannur",
+      "wedding planners Chemperi",
+      "wedding planner Kannur",
+      "wedding decoration Kannur",
+      "wedding decorators Chemperi",
+      "stage decoration Chemperi",
+      "stage decoration Kannur",
+      "mandap decoration Kannur",
+      "haldi decoration Kannur",
+      "mehendi decor Kannur",
+      "Christian wedding decor Kannur",
+      "reception stage decoration Kannur",
+      "catering Chemperi",
+      "catering services Kannur",
+      "Kerala sadya catering Kannur",
+      "biriyani catering Kannur",
+      "birthday party event management Kannur",
+      "event planners Sreekandapuram",
+      "event planners Thaliparamba",
+      "event planners Taliparamba",
+      "event planners Payyavoor",
+      "event planners Alakode",
+      "event planners Iritty"
+    ]
+  }
 }

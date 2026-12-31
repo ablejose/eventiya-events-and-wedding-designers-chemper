@@ -22,6 +22,8 @@ export const copy = {
   gallery: { ...templateCopy.gallery, ...vc.gallery },
   process: { ...templateCopy.process, ...vc.process },
   about: { ...templateCopy.about, ...vc.about },
+  // Browser/PWA theme colour follows the event's own dark brand colour when it has one.
+  theme: { ...templateCopy.theme, ...(event.theme?.dark ? { themeColor: event.theme.dark } : {}) },
 };
 
 export const site = {
@@ -44,6 +46,7 @@ export const site = {
   whatsapp: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || event.contact.whatsapp,
   address: event.location.address,
   serviceAreas: event.location.serviceAreas,
+  serviceNote: event.location.serviceNote,
   rating: event.reputation.rating,
   reviews: event.reputation.reviews,
   hours: event.location.hours,
@@ -75,6 +78,11 @@ export const heroSlides = (event.media.heroSlides ?? TEMPLATE_HERO_SLIDES).map(s
 
 /** Optional transparent brand mark for the loader + header. */
 export const logoMark = event.media.logoMark ? asset(event.media.logoMark) : undefined;
+
+/** Optional full wordmark for the header (light version over the hero, dark once solid). */
+export const logoWide = event.media.logoWide
+  ? { onDark: asset(event.media.logoWide.onDark), onLight: asset(event.media.logoWide.onLight) }
+  : undefined;
 
 export const DEFAULT_WA_MESSAGE = t(templateCopy.cta.waMessage);
 

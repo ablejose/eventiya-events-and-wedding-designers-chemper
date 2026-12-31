@@ -2,9 +2,10 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
 import { Menu, X, Phone } from "lucide-react";
-import { site, navLinks, telLink, waLink, copy, logoMark } from "@/config/site";
+import { site, navLinks, telLink, waLink, copy, logoMark, logoWide } from "@/config/site";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
@@ -62,16 +63,30 @@ export default function Header() {
   };
 
   return (
+    <>
     <header
       className={cn(
         "fixed inset-x-0 top-0 z-50 transition-all duration-500",
         solid
-          ? "border-b border-sand/70 bg-[rgba(255,255,255,0.88)] backdrop-blur-[16px]"
-          : "border-b border-espresso/30 bg-[rgba(36,28,21,0.92)] backdrop-blur-[10px]"
+          ? "border-b border-sand/70 bg-[rgba(255,255,255,0.97)] md:bg-[rgba(255,255,255,0.88)] md:backdrop-blur-[16px]"
+          : logoWide
+            ? "border-b border-transparent bg-gradient-to-b from-black/55 via-black/20 to-transparent"
+            : "border-b border-espresso/30 bg-[rgba(36,28,21,0.97)] md:bg-[rgba(36,28,21,0.92)] md:backdrop-blur-[10px]"
       )}
     >
-      <div className="mx-auto flex max-w-shell items-center justify-between px-5 py-4 md:px-8">
+      <div className={cn("mx-auto flex max-w-shell items-center justify-between px-5 md:px-8", logoWide ? "py-2.5" : "py-4")}>
         <Link href="/" className="flex items-center gap-3 leading-none" aria-label={`${site.fullName} home`}>
+          {logoWide ? (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              src={solid ? logoWide.onLight : logoWide.onDark}
+              alt={site.fullName}
+              width={712}
+              height={294}
+              className="h-12 w-auto object-contain md:h-14"
+            />
+          ) : (
+          <>
           {logoMark && (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={logoMark} alt="" aria-hidden className="h-9 w-9 object-contain" />
@@ -84,6 +99,8 @@ export default function Header() {
             {site.kicker}
           </span>
           </span>
+          </>
+          )}
         </Link>
 
         <nav className="hidden items-center gap-8 lg:flex" aria-label="Primary">
@@ -123,12 +140,15 @@ export default function Header() {
           <Menu size={22} />
         </button>
       </div>
+    </header>
 
+      {/* Outside <header>: its backdrop-blur would make it the drawer's containing block,
+          clipping the "fixed inset-0" drawer to the header's height. */}
       <AnimatePresence onExitComplete={runPendingScroll}>
         {open && (
-          <motion.div className="fixed inset-0 z-[60] lg:hidden" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+          <m.div className="fixed inset-0 z-[60] lg:hidden" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
             {/* Backdrop — tap outside the panel to close */}
-            <motion.div
+            <m.div
               aria-hidden
               onClick={() => setOpen(false)}
               className="absolute inset-0 bg-ink/60 backdrop-blur-sm"
@@ -139,7 +159,7 @@ export default function Header() {
             />
 
             {/* Drawer */}
-            <motion.div
+            <m.div
               role="dialog"
               aria-modal="true"
               aria-label="Menu"
@@ -157,11 +177,11 @@ export default function Header() {
               </div>
               <nav className="mt-10 flex flex-col gap-1" aria-label="Mobile">
                 {navLinks.map((l, i) => (
-                  <motion.div key={l.href} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 + i * 0.08 }}>
+                  <m.div key={l.href} initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.12 + i * 0.08 }}>
                     <a href={l.href} onClick={(e) => handleNavClick(e, l.href)} className="block border-b border-ivory/10 py-4 font-display text-3xl">
                       {l.label}
                     </a>
-                  </motion.div>
+                  </m.div>
                 ))}
               </nav>
               <div className="mt-auto flex flex-col gap-3">
@@ -172,10 +192,10 @@ export default function Header() {
                   Call {site.phone}
                 </Button>
               </div>
-            </motion.div>
-          </motion.div>
+            </m.div>
+          </m.div>
         )}
       </AnimatePresence>
-    </header>
+    </>
   );
 }

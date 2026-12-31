@@ -13,7 +13,8 @@ const config: Config = {
     extend: {
       colors: {
         ink: "#1E1712",
-        espresso: "#241C15",
+        // Theme-able dark surface (event `theme.dark`); channels so `bg-espresso/30` still works.
+        espresso: "rgb(var(--espresso-rgb) / <alpha-value>)",
         ivory: "#FFFFFF",
         cream: "#FDFAF3",
         sand: "#E8DCC7",

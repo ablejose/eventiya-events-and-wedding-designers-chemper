@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
 import { waLink } from "@/config/site";
 
@@ -36,7 +37,7 @@ export default function WhatsAppFab() {
   return (
     <AnimatePresence>
       {visible && !covered && (
-        <motion.a
+        <m.a
           href={waLink()}
           target="_blank"
           rel="noopener noreferrer"
@@ -50,7 +51,7 @@ export default function WhatsAppFab() {
         >
           <WhatsAppIcon size={18} />
           <span className="hidden sm:inline">Chat with us</span>
-        </motion.a>
+        </m.a>
       )}
     </AnimatePresence>
   );

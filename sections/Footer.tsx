@@ -1,7 +1,7 @@
 import { Phone, MapPin, Clock, Instagram, Facebook, Mail, Navigation } from "lucide-react";
 import Reveal from "@/components/Reveal";
 import { WhatsAppIcon } from "@/components/ui/WhatsAppIcon";
-import { copy, logoMark, site, telLink, waLink } from "@/config/site";
+import { copy, logoMark, logoWide, site, telLink, waLink } from "@/config/site";
 import { t } from "@/lib/copy";
 
 const tel = (p: string) => `tel:${p.replace(/[^\d+]/g, "")}`;
@@ -88,6 +88,10 @@ export default function Footer() {
         <div className="h-px w-full" style={{ background: "linear-gradient(90deg, transparent, rgba(196,137,46,0.45), transparent)" }} />
         <div className="mt-10 grid grid-cols-1 gap-8 md:grid-cols-3">
           <div>
+            {logoWide ? (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={logoWide.onDark} alt={site.fullName} width={712} height={294} className="h-20 w-auto object-contain" />
+            ) : (
             <div className="flex items-center gap-3">
               {logoMark && (
                 // eslint-disable-next-line @next/next/no-img-element
@@ -98,14 +102,23 @@ export default function Footer() {
                 <p className="mt-1 font-sans text-[0.62rem] uppercase tracking-[0.26em] text-saffron">{site.kicker}</p>
               </div>
             </div>
+            )}
             <p className="mt-4 max-w-xs font-sans text-sm font-light leading-relaxed text-ivory/60">{site.tagline}</p>
           </div>
 
           <div className="font-sans text-sm text-ivory/70">
-            <p className="eyebrow" style={{ color: "var(--saffron)" }}>
-              {copy.footer.areasLabel}
-            </p>
-            <p className="mt-3">{site.serviceAreas.join(" · ")}</p>
+            {site.serviceNote ? (
+              <p className="eyebrow" style={{ color: "var(--saffron)" }}>
+                {site.serviceNote}
+              </p>
+            ) : (
+              <>
+                <p className="eyebrow" style={{ color: "var(--saffron)" }}>
+                  {copy.footer.areasLabel}
+                </p>
+                <p className="mt-3">{site.serviceAreas.join(" · ")}</p>
+              </>
+            )}
           </div>
 
           <div className="md:justify-self-end">

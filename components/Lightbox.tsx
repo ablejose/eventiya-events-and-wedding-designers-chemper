@@ -1,7 +1,8 @@
 "use client";
 
 import { useCallback, useEffect } from "react";
-import { AnimatePresence, motion } from "motion/react";
+import { AnimatePresence } from "motion/react";
+import * as m from "motion/react-m";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 import type { GalleryItem } from "@/config/gallery";
 import { Img } from "@/components/ui/Img";
@@ -47,7 +48,7 @@ export default function Lightbox({
   return (
     <AnimatePresence>
       {open && item && (
-        <motion.div
+        <m.div
           role="dialog"
           aria-modal="true"
           aria-label={item.alt}
@@ -67,7 +68,7 @@ export default function Lightbox({
           >
             <ChevronLeft size={24} />
           </button>
-          <motion.figure
+          <m.figure
             key={index}
             className="max-h-[85vh] max-w-4xl overflow-hidden rounded-brand"
             initial={{ scale: 0.94, opacity: 0 }}
@@ -85,7 +86,7 @@ export default function Lightbox({
           >
             <Img src={item.src} alt={item.alt} fallbackSeed={item.src} className="max-h-[80vh] w-auto object-contain" />
             <figcaption className="bg-ink px-4 py-3 font-sans text-sm text-ivory/80">{item.alt}</figcaption>
-          </motion.figure>
+          </m.figure>
           <button
             aria-label="Next image"
             onClick={(e) => { e.stopPropagation(); go(1); }}
@@ -93,7 +94,7 @@ export default function Lightbox({
           >
             <ChevronRight size={24} />
           </button>
-        </motion.div>
+        </m.div>
       )}
     </AnimatePresence>
   );

@@ -17,3 +17,7 @@ next-env.d.ts
 
 # Bulk site generator (scripts/sitegen.mjs): caches, worker copies, logs, results
 /.sitegen/
+.env*
+
+# private documents (bills) — never deployed or committed
+billing/

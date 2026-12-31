@@ -5,6 +5,7 @@
 :root {
   --ink: #1e1712;
   --espresso: #241c15;
+  --espresso-rgb: 36 28 21;
   --ivory: #ffffff;
   --cream: #fdfaf3;
   --sand: #e8dcc7;
@@ -31,16 +32,114 @@ body {
   overflow-x: hidden;
 }
 
-/* Lenis */
-html.lenis,
-html.lenis body {
-  height: auto;
+/* Native scrolling — no smoothing library. Wheel and touch move the page 1:1 (no lag to
+   catch up with, so no jerk); only anchor links and scrollIntoView() glide. */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
 }
-.lenis.lenis-smooth {
-  scroll-behavior: auto !important;
+
+/* Reveal-on-scroll: CSS does the motion, components/Reveal.tsx only adds .is-in. */
+.reveal {
+  opacity: 0;
+  transform: translate3d(0, var(--reveal-y, 24px), 0);
+  transition:
+    opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s),
+    transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--reveal-delay, 0s);
 }
-.lenis.lenis-stopped {
-  overflow: hidden;
+.reveal.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+/* Intro (components/Loader.tsx), CSS only so it never waits for JavaScript:
+   0–0.9s ring draws · 1.0s seam opens · 1.05–1.85s curtains part · 1.9s gone. */
+.intro {
+  animation: intro-gone 0s linear 1.9s forwards;
+}
+.intro-curtain {
+  animation: 0.8s cubic-bezier(0.76, 0, 0.24, 1) 1.05s forwards;
+}
+.intro-curtain--top {
+  animation-name: intro-up;
+}
+.intro-curtain--bottom {
+  animation-name: intro-down;
+}
+.intro-seam {
+  transform: scaleX(0);
+  animation: intro-seam 0.7s cubic-bezier(0.22, 1, 0.36, 1) 0.85s forwards;
+}
+.intro-fade {
+  animation: intro-fade 0.35s ease 0.95s forwards;
+}
+.intro-ring {
+  stroke-dasharray: 352;
+  stroke-dashoffset: 352;
+  animation: intro-ring 0.9s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+}
+.intro-mark {
+  opacity: 0;
+  animation: intro-mark 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.1s forwards;
+}
+@keyframes intro-gone {
+  to {
+    visibility: hidden;
+    pointer-events: none;
+  }
+}
+@keyframes intro-up {
+  to {
+    transform: translateY(-100%);
+  }
+}
+@keyframes intro-down {
+  to {
+    transform: translateY(100%);
+  }
+}
+@keyframes intro-seam {
+  50% {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+@keyframes intro-fade {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes intro-ring {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes intro-mark {
+  from {
+    transform: scale(0.82);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+/* Seen this session, or the visitor prefers less motion: no intro at all. */
+html.no-intro .intro {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro {
+    display: none;
+  }
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
 
 /* Type helpers */
