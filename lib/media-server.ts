@@ -1,31 +1,34 @@
 import { del, get, head, list, put } from "@vercel/blob";
-import { unstable_cache } from "next/cache";
 import { LIMITS, mb } from "@/lib/admin/limits";
 import { probeMp4 } from "@/lib/admin/mp4";
 import { STORE_PATHS } from "@/lib/admin/stage";
 import { bundledPaths, defaultMedia, mediaUrls, type MediaState, mergeMedia } from "@/lib/media";
 
 export const MEDIA_PATH = STORE_PATHS.media;
-export const MEDIA_TAG = "media";
 const UPLOAD_PREFIX = STORE_PATHS.uploads;
 
-/** null = nothing saved yet (use the bundled defaults). Throws on a real read error. */
+/**
+ * The saved choices live in the *private* store, next to the passcode record: only there can a
+ * read skip the CDN (useCache: false). In the public store an overwritten file can come back in
+ * its old version for up to a minute, and the page would be rebuilt, and kept, with old photos.
+ * null = nothing saved yet (use the bundled defaults). Throws on a real read error.
+ */
 async function readSaved(): Promise<unknown | null> {
-  if (!process.env.BLOB_READ_WRITE_TOKEN) return null;
-  const r = await get(MEDIA_PATH, { access: "public", useCache: false });
-  if (!r || r.statusCode !== 200) return null;
+  const token = process.env.ADMIN_READ_WRITE_TOKEN;
+  if (!token) return null;
+  const r = await get(MEDIA_PATH, { access: "private", useCache: false, token });
+  if (!r) return null;
+  if (r.statusCode !== 200) throw new Error(`Couldn't read the saved media (${r.statusCode})`);
   return JSON.parse(await new Response(r.stream).text());
 }
 
 /**
- * What the page renders. Cached under the "media" tag, so the home page stays a
- * static page and is rebuilt only when the admin saves (revalidateTag).
- * If Blob errors during a rebuild the error propagates and Next keeps serving
- * the previous page rather than falling back to defaults.
+ * What the page renders and what the admin edits. The home page is static and is the only
+ * cache: it calls this when it is built, and again after each save (revalidatePath).
+ * If Blob errors during a rebuild the error propagates and Next keeps serving the previous
+ * page rather than falling back to defaults.
  */
-export const getMedia = unstable_cache(async () => mergeMedia(await readSaved()), ["media-v1"], { tags: [MEDIA_TAG] });
-
-export const readMediaFresh = async () => mergeMedia(await readSaved());
+export const readMedia = async () => mergeMedia(await readSaved());
 
 /** "vercel_blob_rw_<storeId>_<secret>" -> "<storeid>.public.blob.vercel-storage.com" */
 function storeHost() {
@@ -56,7 +59,7 @@ export async function validateForSave(raw: unknown, current: MediaState): Promis
   if (!Array.isArray(r.collage) || r.collage.length < LIMITS.collage.min || r.collage.length > LIMITS.collage.max)
     fail(`The collage needs ${LIMITS.collage.min}–${LIMITS.collage.max} photos.`);
   if (!Array.isArray(r.styles) || r.styles.length !== defaultMedia.styles.length) fail("Style cards are incomplete.");
-  if (!Array.isArray(r.create) || r.create.length !== defaultMedia.create.length) fail("“What we create” tiles are incomplete.");
+  if (!Array.isArray(r.create) || r.create.length !== defaultMedia.create.length) fail("“What we do” tiles are incomplete.");
   for (const c of r.collage || []) {
     if (!SPANS.includes(c?.span)) fail("Unknown collage layout.");
     if (typeof c?.alt !== "string" || c.alt.length > LIMITS.alt.max) fail(`Photo descriptions must be under ${LIMITS.alt.max} characters.`);
@@ -103,7 +106,8 @@ export async function validateForSave(raw: unknown, current: MediaState): Promis
 
 export async function saveMedia(state: MediaState) {
   await put(MEDIA_PATH, JSON.stringify(state), {
-    access: "public",
+    access: "private",
+    token: process.env.ADMIN_READ_WRITE_TOKEN,
     contentType: "application/json",
     addRandomSuffix: false,
     allowOverwrite: true,

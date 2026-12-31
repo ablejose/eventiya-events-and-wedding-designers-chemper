@@ -52,7 +52,8 @@ const SPANS: Span[] = ["", "wide", "tall"];
 
 function mergeVideo(raw: unknown, d: VideoMedia): VideoMedia {
   const r = obj(raw);
-  const src = str(r.src, d.src);
+  // "" is a real choice: the owner replaced the clip with a photo.
+  const src = typeof r.src === "string" ? r.src : d.src;
   const s = obj(r.small);
   // A phone cut belongs to its main clip: if the main clip changed and no phone cut came with it, drop the old one.
   const small =

@@ -7,18 +7,22 @@ import Create from "@/sections/editorial/Create";
 import Reviews from "@/sections/editorial/Reviews";
 import Faq from "@/sections/editorial/Faq";
 import Menu from "@/sections/Menu";
+import Closing from "@/sections/editorial/Closing";
 import Footer from "@/sections/Footer";
-import { getMedia } from "@/lib/media-server";
+import { readMedia } from "@/lib/media-server";
 
 /**
  * Editorial layout:
  *   hero -> at a glance -> statement + photo -> celebrations (stacked cards) -> ideas collage
- *   -> what we do -> reviews -> FAQ -> menu quote builder -> visit / map footer.
+ *   -> what we do -> reviews -> FAQ -> menu quote builder -> closing clip -> visit / map footer.
  *
- * Photos come from getMedia(): the admin panel's saved choices, or the bundled defaults.
+ * Photos come from readMedia(): the admin panel's saved choices, or the bundled defaults.
  */
+// Built once and served as a file; a save in /admin rebuilds it (app/api/admin/media/route.ts).
+export const dynamic = "force-static";
+
 export default async function HomePage() {
-  const media = await getMedia();
+  const media = await readMedia();
   return (
     <main>
       <Hero video={media.hero} />
@@ -30,6 +34,7 @@ export default async function HomePage() {
       <Reviews />
       <Faq />
       <Menu />
+      <Closing />
       <Footer />
     </main>
   );

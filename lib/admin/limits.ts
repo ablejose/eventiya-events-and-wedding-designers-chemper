@@ -37,7 +37,10 @@ export const IMAGE_SPECS = {
   thumb: { long: 760, q: 0.72 },
   create: { w: 640, h: 640, crop: true, q: 0.75, minLong: 500 },
   poster: { long: 1280, q: 0.75 },
-  // The stage photo under "Not just an event": a 16:9 frame for wider screens, a 4:5 crop for phones.
+  // The big picture at the top of the page: wide screens, and a tall crop for phones.
+  hero: { w: 1920, h: 1080, crop: true, q: 0.78, minLong: 1200 },
+  heroPhone: { w: 864, h: 1536, crop: true, q: 0.78, minLong: 1000 },
+  // The photo under the "Great food" statement: a 16:9 frame for wider screens, a 4:5 crop for phones.
   stage: { w: 1920, h: 1080, crop: true, q: 0.8, minLong: 1200 },
   stagePhone: { w: 864, h: 1080, crop: true, q: 0.8, minLong: 900 },
 } as const;

@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { create as createCopy, styles as stylesCopy } from "@/config/page";
+import { site } from "@/config/site";
 import { IMAGE_SPECS, LIMITS, mb } from "@/lib/admin/limits";
 import { checkVideo, posterFrom, processImage, setUploadRoot, uploadBlob } from "@/lib/admin/media-tools";
 import { asset } from "@/lib/copy";
@@ -248,20 +249,60 @@ function Editor({ onOut }: { onOut: () => void }) {
       }));
     });
 
-  // The stage section is a still photo now (it used to be a clip): only its two images change.
-  const replaceStage = (part: "wide" | "phone", file: File) =>
-    run(`stage-${part}`, part === "wide" ? "Stage photo" : "Stage photo (phones)", async (say) => {
+  /**
+   * The two big photos (top of page, and the one under the statement), each with a wide and a
+   * phone version. A top-of-page photo takes the place of any video there. Replacing the wide
+   * one also drops an original phone version, so phones never keep showing the old picture.
+   */
+  const replacePhoto = (which: "hero" | "moment", part: "wide" | "phone", file: File) =>
+    run(`${which}-photo-${part}`, part === "wide" ? "Photo" : "Phone photo", async (say) => {
       say("Compressing…");
-      const { main } = await processImage(file, part === "wide" ? "stage" : "stagePhone");
-      const url = await uploadBlob("moment", main, "image", (p) => say(`Uploading ${Math.round(p)}%`));
-      patch((d) => ({
-        ...d,
-        moment:
-          part === "wide"
-            ? { ...d.moment, poster: url }
-            : { ...d.moment, small: { src: d.moment.small?.src ?? d.moment.src, poster: url } },
-      }));
+      const spec = which === "hero" ? (part === "wide" ? "hero" : "heroPhone") : part === "wide" ? "stage" : "stagePhone";
+      const { main } = await processImage(file, spec);
+      const url = await uploadBlob(which, main, "image", (p) => say(`Uploading ${Math.round(p)}%`));
+      patch((d) => {
+        const v = d[which];
+        const ownPhone = v.small && !v.small.src && v.small.poster !== defaults[which].small?.poster ? v.small : null;
+        return {
+          ...d,
+          [which]: part === "wide" ? { src: "", poster: url, small: ownPhone } : { ...v, small: { src: "", poster: url } },
+        };
+      });
     });
+
+  const photoPair = (which: "hero" | "moment", phoneTitle: string, phoneRatio: string) => {
+    const v = draft[which];
+    const phone = v.small?.poster ?? v.poster;
+    const savedPhone = saved[which].small?.poster ?? saved[which].poster;
+    return (
+      <div className="grid grid-cols-[2fr_1fr] items-start gap-4 md:max-w-2xl">
+        <ImageSlot
+          title="Wider screens (16:9)"
+          src={v.poster}
+          ratio="aspect-video"
+          changed={v.poster !== saved[which].poster}
+          isDefault={v.poster === defaults[which].poster}
+          status={status[`${which}-photo-wide`]}
+          disabled={uploading || saving}
+          onFile={(f) => replacePhoto(which, "wide", f)}
+          onReset={() => patch((d) => ({ ...d, [which]: defaults[which] }))}
+        />
+        <ImageSlot
+          title={phoneTitle}
+          src={phone}
+          ratio={phoneRatio}
+          changed={phone !== savedPhone}
+          // Nothing to go back to unless a separate phone photo was uploaded.
+          isDefault={!v.small || v.small.poster === defaults[which].small?.poster}
+          status={status[`${which}-photo-phone`]}
+          // A phone photo beside a video would never show: the video covers it.
+          disabled={uploading || saving || !!v.src}
+          onFile={(f) => replacePhoto(which, "phone", f)}
+          onReset={() => patch((d) => ({ ...d, [which]: { ...d[which], small: d[which].poster === defaults[which].poster ? defaults[which].small : null } }))}
+        />
+      </div>
+    );
+  };
 
   const replaceImage = (group: "styles" | "create", i: number, file: File, label: string) =>
     run(`${group}-${i}`, label, async (say) => {
@@ -270,7 +311,8 @@ function Editor({ onOut }: { onOut: () => void }) {
       const url = await uploadBlob(group, main, "image", (p) => say(`Uploading ${Math.round(p)}%`));
       patch((d) => {
         const arr = [...d[group]] as { image: string }[];
-        arr[i] = { ...arr[i], image: url };
+        // The old description was of the old picture.
+        arr[i] = group === "styles" ? ({ image: url, alt: `${label}, ${site.fullName}` } as { image: string }) : { ...arr[i], image: url };
         return { ...d, [group]: arr } as MediaState;
       });
     });
@@ -343,16 +385,23 @@ function Editor({ onOut }: { onOut: () => void }) {
         </div>
       )}
 
-      <Section title="Top-of-page video" note={VIDEO_RULE}>
+      <Section
+        title="Top-of-page photo"
+        note={`${photoRule(IMAGE_SPECS.hero.minLong)} The first thing visitors see. Without a phone photo, phones show the middle of the wide one.`}
+      >
+        {photoPair("hero", "Phones (tall)", "aspect-[9/16]")}
+      </Section>
+
+      <Section title="Top-of-page video (optional)" note={`${VIDEO_RULE} It plays in place of the photo above; uploading a new photo there removes it.`}>
         <div className="grid gap-5 md:grid-cols-2">
           <VideoSlot
-            title="Top of page (hero)"
+            title="Top of page"
             value={draft.hero}
-            changed={changed(draft.hero, saved.hero)}
+            changed={draft.hero.src !== saved.hero.src || draft.hero.small?.src !== saved.hero.small?.src}
             isDefault={!changed(draft.hero, defaults.hero)}
             status={status["hero-main"] || status["hero-small"]}
             disabled={uploading || saving}
-            onMain={(f) => replaceVideo("hero", "main", f, "Hero video")}
+            onMain={(f) => replaceVideo("hero", "main", f, "Top-of-page video")}
             onSmall={(f) => replaceVideo("hero", "small", f, "Phone version")}
             onDropSmall={() => patch((d) => ({ ...d, hero: { ...d.hero, small: null } }))}
             onReset={() => patch((d) => ({ ...d, hero: defaults.hero }))}
@@ -361,36 +410,13 @@ function Editor({ onOut }: { onOut: () => void }) {
       </Section>
 
       <Section
-        title="Stage photo"
-        note={`${photoRule(IMAGE_SPECS.stage.minLong)} The wide photo is cropped to 16:9 for computers and tablets; the phone photo to a 4:5 portrait. Both crop from the centre.`}
+        title="Food photo"
+        note={`${photoRule(IMAGE_SPECS.stage.minLong)} The large photo under “Great food brings everyone to the table”. Both versions crop from the centre.`}
       >
-        <div className="grid grid-cols-[2fr_1fr] gap-4 md:max-w-2xl">
-          <ImageSlot
-            title="Wider screens (16:9)"
-            src={draft.moment.poster}
-            ratio="aspect-video"
-            changed={draft.moment.poster !== saved.moment.poster}
-            isDefault={draft.moment.poster === defaults.moment.poster}
-            status={status["stage-wide"]}
-            disabled={uploading || saving}
-            onFile={(f) => replaceStage("wide", f)}
-            onReset={() => patch((d) => ({ ...d, moment: { ...d.moment, poster: defaults.moment.poster } }))}
-          />
-          <ImageSlot
-            title="Phones (4:5)"
-            src={draft.moment.small?.poster ?? draft.moment.poster}
-            ratio="aspect-[4/5]"
-            changed={draft.moment.small?.poster !== saved.moment.small?.poster}
-            isDefault={draft.moment.small?.poster === defaults.moment.small?.poster}
-            status={status["stage-phone"]}
-            disabled={uploading || saving}
-            onFile={(f) => replaceStage("phone", f)}
-            onReset={() => patch((d) => ({ ...d, moment: { ...d.moment, small: defaults.moment.small } }))}
-          />
-        </div>
+        {photoPair("moment", "Phones (4:5)", "aspect-[4/5]")}
       </Section>
 
-      <Section title="Wedding style cards" note={photoRule(IMAGE_SPECS.style.minLong) + " Cropped to a 4:5 portrait from the centre."}>
+      <Section title="Celebration cards" note={photoRule(IMAGE_SPECS.style.minLong) + " Cropped to a 4:5 portrait from the centre."}>
         <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
           {draft.styles.map((s, i) => (
             <ImageSlot
@@ -482,7 +508,7 @@ function Editor({ onOut }: { onOut: () => void }) {
         </ul>
       </Section>
 
-      <Section title="“What we create” tiles" note={photoRule(IMAGE_SPECS.create.minLong) + " Cropped square from the centre."}>
+      <Section title="“What we do” tiles" note={photoRule(IMAGE_SPECS.create.minLong) + " Cropped square from the centre."}>
         <div className="grid grid-cols-2 gap-4 md:grid-cols-4">
           {draft.create.map((t, i) => (
             <ImageSlot
@@ -590,19 +616,23 @@ function VideoSlot(p: {
         <Badge show={p.changed} />
       </div>
       <div className="relative mt-2 aspect-video overflow-hidden rounded-xl bg-black">
-        <video key={v.src} src={asset(v.src)} poster={asset(v.poster)} muted loop playsInline autoPlay className="h-full w-full object-cover" />
+        {v.src ? (
+          <video key={v.src} src={asset(v.src)} poster={asset(v.poster)} muted loop playsInline autoPlay className="h-full w-full object-cover" />
+        ) : (
+          <p className="grid h-full place-items-center p-4 text-center text-sm text-white/70">No video yet. Visitors see the photo.</p>
+        )}
         {p.status && <div className="absolute inset-0 grid place-items-center bg-black/60 p-3 text-center text-sm text-white">{p.status}</div>}
       </div>
-      <p className="mt-2 text-xs text-ink/55">
-        Phone version: {v.small ? "uploaded (vertical clip for phones)" : "none — phones show the main video, cropped"}
-      </p>
+      {v.src && <p className="mt-2 text-xs text-ink/55">
+        Phone version: {v.small?.src ? "uploaded (vertical clip for phones)" : "none — phones show the main video, cropped"}
+      </p>}
       <div className="mt-2 flex flex-wrap gap-1">
-        <Pick accept={VIDEO_ACCEPT} className={small} disabled={p.disabled} onFiles={([f]) => p.onMain(f)}>Replace video</Pick>
-        <Pick accept={VIDEO_ACCEPT} className={small} disabled={p.disabled} onFiles={([f]) => p.onSmall(f)}>
-          {v.small ? "Replace phone version" : "Add phone version"}
-        </Pick>
-        {v.small && <button className={small} disabled={p.disabled} onClick={p.onDropSmall}>Remove phone version</button>}
-        {!p.isDefault && <button className={small} disabled={p.disabled} onClick={p.onReset}>Original</button>}
+        <Pick accept={VIDEO_ACCEPT} className={small} disabled={p.disabled} onFiles={([f]) => p.onMain(f)}>{v.src ? "Replace video" : "Add video"}</Pick>
+        {v.src && <Pick accept={VIDEO_ACCEPT} className={small} disabled={p.disabled} onFiles={([f]) => p.onSmall(f)}>
+          {v.small?.src ? "Replace phone version" : "Add phone version"}
+        </Pick>}
+        {v.src && v.small?.src && <button className={small} disabled={p.disabled} onClick={p.onDropSmall}>Remove phone version</button>}
+        {v.src && !p.isDefault && <button className={small} disabled={p.disabled} onClick={p.onReset}>Remove video</button>}
       </div>
     </div>
   );

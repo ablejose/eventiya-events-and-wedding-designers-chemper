@@ -8,7 +8,7 @@ export default function Hero({ video }: { video: VideoMedia }) {
   return (
     <section aria-label={site.fullName} className="relative h-[100svh] min-h-[560px] w-full overflow-hidden bg-ink">
       <div className="absolute inset-0">
-        <LoopVideo src={video.src} poster={video.poster} small={video.small ? { media: hero.video.small.media, ...video.small } : undefined} label={hero.alt} eager />
+        <LoopVideo src={video.src} poster={video.poster} small={video.small ? { media: hero.video.small.media, ...video.small } : undefined} label={video.poster === hero.video.poster ? hero.alt : `${site.fullName}, ${site.city}`} eager />
       </div>
       {/* Legibility: darker centre band, then a white fade into the page like a veil. */}
       <div aria-hidden className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(5,16,12,0.66)_0%,rgba(5,16,12,0.42)_50%,rgba(5,16,12,0.15)_100%)]" />

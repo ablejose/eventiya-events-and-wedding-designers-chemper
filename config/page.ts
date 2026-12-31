@@ -7,8 +7,9 @@
  * Headline parts: plain strings render as upright capitals, `{ em }` as the
  * italic serif accent.
  *
- * PHOTOS ARE STOCK for now (cut from public/template). Until Wink's own photos replace
- * them, no copy may present them as Wink's past work.
+ * Photos and clips come from the wedding album and film Wink sent. STILL STOCK, because the
+ * album has no food: styles/feast, the food photo (moment), and the create tiles sadya, buffet,
+ * live and tables. No copy may present those as Wink's own work.
  */
 export type Line = (string | { em: string })[];
 
@@ -18,13 +19,13 @@ export const hero = {
   lines: [["Every feast,"], [{ em: "a" }, "celebration."]] as Line[],
   cta: "Plan Your Celebration",
   /** What the picture shows (alt text). */
-  alt: "Wedding entrance draped in gold and maroon with flowers, fairy lights and a petal-strewn path",
+  alt: "Wedding stage with brass lamps, jasmine garlands and flowers set for a Kerala wedding ceremony",
   video: {
-    // No clip yet: with an empty src the poster shows alone, with a slow CSS zoom.
-    src: "",
+    // With an empty src the poster shows alone, with a slow CSS zoom.
+    src: "video/hero.mp4",
     poster: "video/hero-poster.webp",
     // Portrait screens get a portrait cut: fewer pixels to download, nothing cropped away on arrival.
-    small: { media: "(max-aspect-ratio: 4/5)", src: "", poster: "video/hero-poster-m.webp" },
+    small: { media: "(max-aspect-ratio: 4/5)", src: "video/hero-m.mp4", poster: "video/hero-poster-m.webp" },
   },
 };
 
@@ -65,40 +66,42 @@ export const styles = {
       title: ["Rituals,", { em: "beautifully framed" }] as Line,
       body: "A flower-dressed mandap, brass lamps and warm light, with the seating and dining planned around the muhurtham so both families can simply be there.",
       image: "styles/traditional.webp",
-      alt: "Wedding mandap with white drapes, marigold garlands and brass lamps",
+      alt: "Lit brass lamps, banana leaves and flowers at a Kerala wedding ritual",
     },
     {
       kicker: "Receptions",
-      title: ["Tables set for", { em: "a long evening" }] as Line,
-      body: "Dressed tables, floral centrepieces and a stage the whole hall can see, with dinner timed to the programme.",
+      title: ["A stage", { em: "to remember" }] as Line,
+      body: "Flowers, warm light and a stage the whole hall can see, with dressed tables and dinner timed to the programme.",
       image: "styles/reception.webp",
-      alt: "Banquet hall with crystal chandeliers, white table linen and floral centrepieces",
+      alt: "Bride and groom in rose garlands on a gold wedding stage with fresh flowers",
     },
     {
       kicker: "Outdoor & Evening Events",
-      title: ["Dinner", { em: "under the lights" }] as Line,
+      title: ["Evenings", { em: "under the lights" }] as Line,
       body: "Fairy lights, a buffet line and hot food served fresh, for engagements, birthdays, housewarmings and family get-togethers.",
       image: "styles/evening.webp",
-      alt: "Outdoor evening buffet under fairy lights with a chef serving from chafing dishes",
+      alt: "Couple under a canopy of fairy lights at an evening celebration",
     },
   ],
 };
 
 /** The collage — strongest frames first; `span` shapes the bento grid on desktop. */
 export const collage = {
-  heading: [["Ideas"], [{ em: "for" }, "your day"]] as Line[],
-  sub: "Looks and spreads to start from. Photos are illustrative.",
+  heading: [["Moments"], [{ em: "worth" }, "keeping"]] as Line[],
+  sub: "Stages, rituals and the small details, from real Kerala weddings.",
   items: [
-    { src: "gallery/01.webp", span: "wide", alt: "Floral wedding entrance with gold drapes, lamps and a petal path at dusk" },
-    { src: "gallery/02.webp", span: "tall", alt: "Reception hall draped in red fabric with crystal chandeliers over a white stage" },
-    { src: "gallery/03.webp", span: "tall", alt: "Bride in a red veil under strings of fairy lights" },
-    { src: "gallery/04.webp", span: "wide", alt: "Kerala sadya on banana leaves along a long dining table" },
-    { src: "gallery/05.webp", span: "", alt: "Banquet tables with white linen, gold sashes and rose centrepieces" },
-    { src: "gallery/06.webp", span: "", alt: "Night buffet line on a lawn lit with fairy lights" },
-    { src: "gallery/07.webp", span: "wide", alt: "Wedding mandap on a stage with marigold garlands and flower pillars" },
-    { src: "gallery/08.webp", span: "", alt: "Row of serving dishes filled with curries and rice" },
-    { src: "gallery/10.webp", span: "", alt: "Outdoor reception with lantern lights, red carpet and dressed tables" },
-    { src: "gallery/09.webp", span: "wide", alt: "Indian wedding buffet with curries, breads and flowers" },
+    { src: "gallery/01.webp", span: "wide", alt: "Wedding stage with a gold backdrop, draped ceiling and blue and white flowers" },
+    { src: "gallery/02.webp", span: "tall", alt: "Bride in a red silk saree before a floral wedding backdrop" },
+    { src: "gallery/03.webp", span: "tall", alt: "Kerala bride in temple jewellery and mehndi" },
+    { src: "gallery/04.webp", span: "wide", alt: "Floral arch at a wedding entrance as the couple arrive" },
+    { src: "gallery/05.webp", span: "", alt: "Rose petal garlands on banana leaf" },
+    { src: "gallery/06.webp", span: "", alt: "Lit brass lamp and flowers at a wedding ritual" },
+    { src: "gallery/07.webp", span: "wide", alt: "Groom tying the thali as rose petals fall" },
+    { src: "gallery/08.webp", span: "", alt: "Plate of jalebi and laddu" },
+    { src: "gallery/10.webp", span: "tall", alt: "Newly married couple in the greenery" },
+    { src: "gallery/09.webp", span: "wide", alt: "Hands joined in the kanyadaan ritual" },
+    { src: "gallery/12.webp", span: "tall", alt: "Bride and groom in prayer at the temple" },
+    { src: "gallery/11.webp", span: "wide", alt: "Priest beside lit brass lamps on a wedding stage" },
   ],
 };
 
@@ -168,3 +171,16 @@ export const offerings: { name: string; description: string }[] = [
   { name: "Entrance, lighting & hall décor", description: "Entrance arches, hall draping, table styling and evening lighting." },
   { name: "Birthday & family event catering", description: "Catering and décor for birthdays, engagements, housewarmings and get-togethers." },
 ];
+
+/** The last picture before the contact details: a wide clip with one clear next step. */
+export const closing = {
+  lines: [["Now, let’s plan"], [{ em: "yours" }]] as Line[],
+  sub: "Tell us the date, the place and roughly how many guests. We’ll take it from there.",
+  cta: "Message us on WhatsApp",
+  alt: "Rose petals falling on a couple during a Kerala wedding ceremony",
+  video: {
+    src: "video/closing.mp4",
+    poster: "video/closing-poster.webp",
+    small: { media: "(max-aspect-ratio: 4/5)", src: "video/closing-m.mp4", poster: "video/closing-poster-m.webp" },
+  },
+};

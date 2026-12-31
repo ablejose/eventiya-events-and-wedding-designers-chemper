@@ -54,7 +54,7 @@ async function encode(c: HTMLCanvasElement, q: number) {
   throw new Error("This photo is too detailed to compress under the limit. Please try another.");
 }
 
-export async function processImage(file: File, kind: "style" | "gallery" | "create" | "stage" | "stagePhone") {
+export async function processImage(file: File, kind: "style" | "gallery" | "create" | "stage" | "stagePhone" | "hero" | "heroPhone") {
   const bmp = await decode(file);
   const spec: ImageSpec = IMAGE_SPECS[kind];
   const { width, height } = bmp;

@@ -1,5 +1,6 @@
 import Reveal from "@/components/Reveal";
 import { moment } from "@/config/page";
+import { site } from "@/config/site";
 import { asset } from "@/lib/copy";
 import { variantsFor } from "@/lib/img-variants";
 import type { VideoMedia } from "@/lib/media";
@@ -12,7 +13,8 @@ import { SoftWash, Heading } from "./ui";
  * tier (lib/warmup.ts), right after the first screen.
  */
 export default function Moment({ video }: { video: VideoMedia }) {
-  const label = moment.alt;
+  // The written description is of the original photo only.
+  const label = video.poster === moment.video.poster ? moment.alt : `Food by ${site.fullName}, ${site.city}`;
   const wide = asset(video.poster);
   const phone = video.small ? asset(video.small.poster) : null;
   const w = variantsFor(wide);

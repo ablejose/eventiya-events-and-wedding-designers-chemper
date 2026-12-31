@@ -14,6 +14,7 @@ libsvtav1 and libx265. Admin-uploaded videos stay H.264 only and are not touched
 import json
 import os
 import subprocess
+from concurrent.futures import ThreadPoolExecutor
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PUBLIC = os.path.join(ROOT, "public")
@@ -24,23 +25,31 @@ VIDEO = os.path.join(PUBLIC, "events", "wink-events-and-catering-pathanapuram", 
 COMMON = ["-an", "-vf", "fps=24", "-g", "48", "-pix_fmt", "yuv420p", "-movflags", "+faststart"]
 CODECS = {
     "av1": ["-c:v", "libsvtav1", "-preset", "3", "-crf", "48", "-svtav1-params", "tune=0"],
-    "hevc": ["-c:v", "libx265", "-preset", "slower", "-crf", "32", "-tag:v", "hvc1", "-x265-params", "log-level=error"],
+    "hevc": ["-c:v", "libx265", "-preset", "slow", "-crf", "32", "-tag:v", "hvc1", "-x265-params", "log-level=error"],
 }
 
 
+def encode(job):
+    name, codec = job
+    src = os.path.join(VIDEO, name)
+    out = os.path.join(VIDEO, f"{name[:-4]}.{codec}.mp4")
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, *COMMON, *CODECS[codec], out], check=True,
+                   stderr=subprocess.DEVNULL if codec == "av1" else None)
+
+
 def main():
+    # originals only, not hero.av1.mp4
+    names = sorted(n for n in os.listdir(VIDEO) if n.endswith(".mp4") and "." not in n[:-4])
+    with ThreadPoolExecutor(2) as pool:
+        list(pool.map(encode, [(n, c) for n in names for c in CODECS]))
+
     manifest = {}
-    for name in sorted(os.listdir(VIDEO)):
-        stem, ext = os.path.splitext(name)
-        if ext != ".mp4" or "." in stem:  # originals only, not hero.av1.mp4
-            continue
+    for name in names:
         src = os.path.join(VIDEO, name)
         size = os.path.getsize(src)
         entry = {}
-        for codec, args in CODECS.items():
-            out = os.path.join(VIDEO, f"{stem}.{codec}.mp4")
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, *COMMON, *args, out], check=True,
-                           stderr=subprocess.DEVNULL if codec == "av1" else None)
+        for codec in CODECS:
+            out = os.path.join(VIDEO, f"{name[:-4]}.{codec}.mp4")
             if os.path.getsize(out) < size:
                 entry[codec] = True
                 print(f"{name:14} {codec:4} {size // 1024:5} KB -> {os.path.getsize(out) // 1024:5} KB")

@@ -15,7 +15,7 @@ export default function SiteLayout({ children }: { children: React.ReactNode }) 
     <>
       <script dangerouslySetInnerHTML={{ __html: INTRO_ONCE }} />
       <noscript>
-        <style>{`.reveal{opacity:1!important;transform:none!important}`}</style>
+        <style>{`.reveal{opacity:1!important;transform:none!important}.orbit-card{opacity:1!important;transform:rotate(var(--a)) translateY(calc(-1*var(--r))) rotate(calc(-1*var(--a)))!important}.orbit-detail{visibility:visible!important;opacity:1!important;transform:none!important;grid-area:auto!important;margin-top:2rem}`}</style>
       </noscript>
       <Loader />
       <Warmup />

@@ -214,7 +214,7 @@ export const templateMenuPresets: MenuPreset[] = [
 export const templateCopy = {
   nav: [
     { label: "Services", href: "#services" },
-    { label: "Ideas", href: "#gallery" },
+    { label: "Gallery", href: "#gallery" },
     { label: "Reviews", href: "#testimonials" },
     { label: "Menu", href: "#menu" },
     { label: "Contact", href: "#contact" },
@@ -258,7 +258,7 @@ export const templateCopy = {
   },
 
   gallery: {
-    eyebrow: "Ideas",
+    eyebrow: "Gallery",
     heading: "Imagine your event like this",
     body: "Real weddings and functions we've catered and styled across {district} — the spreads, the stage and the crowd on the day.",
     photoQuote: "Every plate, petal and place setting — styled by hand.",
@@ -428,7 +428,7 @@ export const variantCopy: Record<
       heading: "Décor, staging and complete event management",
     },
     gallery: {
-      eyebrow: "Ideas",
+      eyebrow: "Gallery",
       heading: "Stages and setups we've styled",
       body: "Real décor, staging and event setups across {district} — the look, the lighting and the layout on the day.",
     },

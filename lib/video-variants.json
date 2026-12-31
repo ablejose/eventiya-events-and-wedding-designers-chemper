@@ -1,1 +1,18 @@
-{}
+{
+ "/events/wink-events-and-catering-pathanapuram/video/closing-m.mp4": {
+  "av1": true,
+  "hevc": true
+ },
+ "/events/wink-events-and-catering-pathanapuram/video/closing.mp4": {
+  "av1": true,
+  "hevc": true
+ },
+ "/events/wink-events-and-catering-pathanapuram/video/hero-m.mp4": {
+  "av1": true,
+  "hevc": true
+ },
+ "/events/wink-events-and-catering-pathanapuram/video/hero.mp4": {
+  "av1": true,
+  "hevc": true
+ }
+}
